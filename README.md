@@ -50,3 +50,16 @@ Syntax, archive integrity, checksums and shop integration preflight were checked
 
 Published GitHub Releases appear on the website changelog. Ordinary commits do not publish announcements or update website installer downloads.
 
+
+## Shop catalogue build — 5 December 2026
+
+- Import missing installed eggs as hidden plans, grouped by game, with bundled artwork or placeholders.
+- Enable fixed packages, player-slot or RAM ordering with admin tick boxes and server-side quantity validation.
+- Delete categories after choosing where to move their plans; existing servers and orders remain.
+- Optional GBP pricing uses published starting-price references where available and labelled resource estimates elsewhere. Quarterly totals have 10% off and yearly totals 20% off; existing orders keep their purchased prices.
+- General updates do not import or reprice automatically. Review resources, nodes, variables and prices before unhiding new plans.
+
+**Raptor_Shop_Catalogue_Update.zip** is the focused guarded updater for the reviewed RC1 layout. Read its README before running. The full installer and feature updater also contain these features.
+
+Validation: 76 PHP 8.3 pricing/integration/controller checks passed, including Blade compilation. The focused live update completed successfully. Clean-VPS installation, live payment processing and each game/egg provisioning combination still require deployment testing. Website files remain separate from this repository.
+
