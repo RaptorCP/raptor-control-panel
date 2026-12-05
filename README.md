@@ -20,3 +20,14 @@ RC2 adds independent Admin, Client/Public, Shop and Login Designer profiles, wor
 Existing settings, Blueprint extensions and orders are preserved by the applicable updater. Third-party addon styling and live provisioning still need testing on your installation.
 
 Original component licence and copyright notices remain in the source archives.
+
+## Latest consolidated fixes
+
+- Navigation buttons, form boxes and server cards follow Designer colours.
+- Login form moved up beneath the banner.
+- One shared shop name updates buttons and the shop header.
+- Configured website links appear in the shop navigation.
+- Removed the visible Footer link field.
+- Removed the announcement character limit and expanded storage; announcements scroll automatically on one line without playback buttons.
+
+Build: 20261205-designer-final-9
