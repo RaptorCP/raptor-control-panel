@@ -1,65 +1,22 @@
 # Raptor Control Panel
 
+Power. Performance. Control.
 
-**Power. Performance. Control.** Developed by Reaper.
+## Raptor 1.4 RC2
 
+[Releases](https://github.com/leerichards021-lgtm/raptor-control-panel/releases) · [Website and documentation](https://www.raptorcp.dev/docs)
 
-Raptor 1.4 RC1 is a release candidate built on Pterodactyl foundations, with Blueprint integration, a public shop and separate admin/client appearance controls.
+This repository contains panel source archives and installation/update packages. Website files are maintained separately.
 
+| Package | Use |
+| --- | --- |
+| Raptor_1.4_RC2_Update.zip | Focused update for an existing Raptor 1.4 panel |
+| Raptor_1.4_Feature_Update.zip | Update supported earlier Raptor installations |
+| Raptor_1.4_Full_Installation.zip | Fresh installation on a new host |
+| Raptor_1.4_RC2_Source.zip | Complete RC2 panel source |
 
-## Packages
+RC2 adds independent Admin, Client/Public, Shop and Login Designer profiles, working colours and images, live desktop/mobile previews and per-profile reset. It includes the shop editor and required-password repairs. Read RC2-RELEASE-NOTES.md and the instructions inside your package before installing. SHA256SUMS-RC2.txt covers the current release archives. RC1 archives are historical.
 
+Existing settings, Blueprint extensions and orders are preserved by the applicable updater. Third-party addon styling and live provisioning still need testing on your installation.
 
-- **Raptor_1.4_RC1_Source.zip** — full panel source snapshot. Extract before developing; this initial repository upload is archive-based, not an unpacked development checkout.
-- **Raptor_1.4_Full_Installation.zip** — fresh installation only. Never install over an existing panel.
-- **Raptor_1.4_Feature_Update.zip** — updater for supported existing Raptor installations.
-- **SHA256SUMS.txt** — verify with `sha256sum -c SHA256SUMS.txt`.
-
-
-Follow the README inside the selected package. Production credentials, live databases and dependency directories are not supplied.
-
-
-## Guides
-
-
-[Website](https://www.raptorcp.dev/) · [Documentation](https://www.raptorcp.dev/docs) · [Install](https://www.raptorcp.dev/install) · [Update](https://www.raptorcp.dev/update) · [Migration](https://www.raptorcp.dev/migrate)
-
-
-Existing Pterodactyl installations require compatibility review and an isolated rehearsal. The server-specific reviewed migration recipe is not a generic installer and is not included here.
-
-
-## Included improvements
-
-
-- Shop categories, public ordering and bulk visibility controls.
-- Imported monthly-price controls.
-- Separate admin/client Designer reset controls.
-- Overview navigation placement and Knowledge Base styling.
-- Scheduler and Redis queue setup improvements.
-- Blueprint integration retaining Webpack and React.
-
-
-## Validation
-
-
-Syntax, archive integrity, checksums and shop integration preflight were checked. The consolidated installer still needs a complete clean-VPS end-to-end rehearsal. Test payments, provisioning and third-party extensions before production use.
-
-
-## Release announcements
-
-
-Published GitHub Releases appear on the website changelog. Ordinary commits do not publish announcements or update website installer downloads.
-
-
-## Shop catalogue build — 5 December 2026
-
-- Import missing installed eggs as hidden plans, grouped by game, with bundled artwork or placeholders.
-- Enable fixed packages, player-slot or RAM ordering with admin tick boxes and server-side quantity validation.
-- Delete categories after choosing where to move their plans; existing servers and orders remain.
-- Optional GBP pricing uses published starting-price references where available and labelled resource estimates elsewhere. Quarterly totals have 10% off and yearly totals 20% off; existing orders keep their purchased prices.
-- General updates do not import or reprice automatically. Review resources, nodes, variables and prices before unhiding new plans.
-
-**Raptor_Shop_Catalogue_Update.zip** is the focused guarded updater for the reviewed RC1 layout. Read its README before running. The full installer and feature updater also contain these features.
-
-Validation: 76 PHP 8.3 pricing/integration/controller checks passed, including Blade compilation. The focused live update completed successfully. Clean-VPS installation, live payment processing and each game/egg provisioning combination still require deployment testing. Website files remain separate from this repository.
-
+Original component licence and copyright notices remain in the source archives.
