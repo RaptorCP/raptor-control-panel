@@ -2,32 +2,18 @@
 
 Power. Performance. Control.
 
-## Raptor 1.4 RC2
+## Latest release: Raptor 1.4 RC4
 
-[Releases](https://github.com/leerichards021-lgtm/raptor-control-panel/releases) · [Website and documentation](https://www.raptorcp.dev/docs)
+[Download the RC4 release bundle](https://github.com/leerichards021-lgtm/raptor-control-panel/releases/download/v1.4.0-rc.4/Raptor_1.4_RC4_Production.zip) · [Release notes and SHA-256](https://github.com/leerichards021-lgtm/raptor-control-panel/releases/tag/v1.4.0-rc.4) · [Website and documentation](https://www.raptorcp.dev/docs)
 
-This repository contains panel source archives and installation/update packages. Website files are maintained separately.
+The bundle contains the full installer, in-place update, Blueprint compatibility package, source archive, production website package, instructions, and checksums.
 
-| Package | Use |
-| --- | --- |
-| Raptor_1.4_RC2_Update.zip | Focused update for an existing Raptor 1.4 panel |
-| Raptor_1.4_Feature_Update.zip | Update supported earlier Raptor installations |
-| Raptor_1.4_Full_Installation.zip | Fresh installation on a new host |
-| Raptor_1.4_RC2_Source.zip | Complete RC2 panel source |
+**Release status:** RC4 is published as a pre-release candidate, not verified as production-ready. Archive integrity, checksums, JSON, Python, shell, and local website-link checks passed. PHP/runtime, database and Redis integration, clean installation, generic upgrade, rollback execution, Wings, checkout/payment, and third-party extension tests were not completed in the build environment. Read the release notes and test on an isolated clone before deployment. The live 24 Play panel was not changed.
 
-RC2 adds independent Admin, Client/Public, Shop and Login Designer profiles, working colours and images, live desktop/mobile previews and per-profile reset. It includes the shop editor and required-password repairs. Read RC2-RELEASE-NOTES.md and the instructions inside your package before installing. SHA256SUMS-RC2.txt covers the current release archives. RC1 archives are historical.
+## Historical releases
 
-Existing settings, Blueprint extensions and orders are preserved by the applicable updater. Third-party addon styling and live provisioning still need testing on your installation.
+RC2 and earlier packages remain in the repository history and [releases](https://github.com/leerichards021-lgtm/raptor-control-panel/releases). The RC4 bundle is the current release candidate.
 
-Original component licence and copyright notices remain in the source archives.
+## Project contents
 
-## Latest consolidated fixes
-
-- Navigation buttons, form boxes and server cards follow Designer colours.
-- Login form moved up beneath the banner.
-- One shared shop name updates buttons and the shop header.
-- Configured website links appear in the shop navigation.
-- Removed the visible Footer link field.
-- Removed the announcement character limit and expanded storage; announcements scroll automatically on one line without playback buttons.
-
-Build: 20261205-designer-final-9
+This repository provides Raptor panel source and release packages. The website is distributed in the RC4 bundle. Existing upstream licensing and attribution notices are retained in the source packages.
