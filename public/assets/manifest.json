@@ -1,0 +1,78 @@
+{
+  "118.7a7ef7c5.js": {
+    "src": "/assets/118.7a7ef7c5.js",
+    "integrity": "sha384-Lxdh5J+DVwCuDqr8z/YyJMfbKRI4ekOjidWVcynBiGn4jlm790P3OVJwUYzdW4MP"
+  },
+  "147.e3137dc2.js": {
+    "src": "/assets/147.e3137dc2.js",
+    "integrity": "sha384-e2oYtsouBxn+LB14ttrB0zixHj3G7X3D9BbxarzEMzZADgGGGdVwJGbGFvAEdPk4"
+  },
+  "157.f090cd14.js": {
+    "src": "/assets/157.f090cd14.js",
+    "integrity": "sha384-pTmK8Ni+UrfrtLWbA3/e7X8520xF98Jmj7TBTJiNQ3MdXR9H6gBTZnPJ8RjULd2Y"
+  },
+  "24.b6d60616.js": {
+    "src": "/assets/24.b6d60616.js",
+    "integrity": "sha384-ZnLFnaM8N2sjXBd93+1sj5EslWHoPDACNBr3qsm9vdEjv/gk/bsMCXrYcLwzc1Uv"
+  },
+  "451.6e0f8f34.js": {
+    "src": "/assets/451.6e0f8f34.js",
+    "integrity": "sha384-DlDGbJsl6FVuRYWOz/3WCJniHRf0dQtpnQrDTUgV7QUnDTabo+G5+B0Y3W5oVePV"
+  },
+  "478.285e5c3a.js": {
+    "src": "/assets/478.285e5c3a.js",
+    "integrity": "sha384-Xr58QJdwWqotTrfjHv2y2C0pwkjWymQwGWYFGqushkFxvStO+XxTOnmRFK2WyNBN"
+  },
+  "483.f7b0aede.js": {
+    "src": "/assets/483.f7b0aede.js",
+    "integrity": "sha384-sZMXxKag7jYqtlxBmMI9r9/1GBlzEUEvznMJcv81O0/j7Ts5iK4CiuASqmwV3vlf"
+  },
+  "497.94e811dc.js": {
+    "src": "/assets/497.94e811dc.js",
+    "integrity": "sha384-wGcbqkK3f7GunhHSjo0lC3ivN+iRL7EgAsic0DSeuFlFg+qopVawHQXOOtdPTfGX"
+  },
+  "568.53f65772.js": {
+    "src": "/assets/568.53f65772.js",
+    "integrity": "sha384-NENwMTqQQNBK12Ui1ik0+jyfCgBdaNnSW4p3jgnpaWVbSURZt6VIP0GJHsAZDVN1"
+  },
+  "925.77d85660.js": {
+    "src": "/assets/925.77d85660.js",
+    "integrity": "sha384-rPx+ptys8T0E5vDi72sOXm6T2DNPX2Xo4s03jWIFR7IMlUVhNJEKtoXMeBQ3c/0N"
+  },
+  "931.0c2e9cda.js": {
+    "src": "/assets/931.0c2e9cda.js",
+    "integrity": "sha384-mYTH1v+DdqI1iCEBVYcXSr7c83GX3Jg1jwCWrcM/z8YIohjnLzIlrqvqul9hoHpI"
+  },
+  "972.44a8e010.js": {
+    "src": "/assets/972.44a8e010.js",
+    "integrity": "sha384-FBTScUXSAA4W0RbmCxV0VKCJwbFafpHvd17Wo4DyY9wXQsAthFl+l89CtH3HGxi7"
+  },
+  "987.849aa72c.js": {
+    "src": "/assets/987.849aa72c.js",
+    "integrity": "sha384-lw/pdhx5+cYmCcDlAGqI35f9UAHk40zYm+7Ju1ZbHaHCcaRdQvUIIT1UvgOdp2pg"
+  },
+  "auth.js": {
+    "src": "/assets/auth.bf22e0a0.js",
+    "integrity": "sha384-amZfc4TUqAtvtoSihP5eX850gD1Fb5+yIc3BSOuLGhngtHR3Lvd5ARN5oBF//h5U"
+  },
+  "dashboard.js": {
+    "src": "/assets/dashboard.2d96578a.js",
+    "integrity": "sha384-84dh8dn73jPH8q74AU6WanGNwNsuRk2GKdm3h9oSkS37Ic6qx9tHuq3zzt7xyHsp"
+  },
+  "ibm-plex-sans-latin-wght-normal.woff2": {
+    "src": "/assets/b33a81b76947ac354369.woff2",
+    "integrity": ""
+  },
+  "main.js": {
+    "src": "/assets/bundle.fb3ed758.js",
+    "integrity": "sha384-3BZ2mYbqsk4lAxMc/UECohTze9AZ5SrI9qEfUzHGtawPWfKGnW8gnWC6ccUSJCc/"
+  },
+  "main.woff2": {
+    "src": "/assets/b33a81b76947ac354369.woff2",
+    "integrity": ""
+  },
+  "server.js": {
+    "src": "/assets/server.c8bfdc9b.js",
+    "integrity": "sha384-PXJszxjm4FNGZxE3QxQin+Yr8bNMz7mNiTueMz9tDL6u/rwas79IUifzFHXhuz1Z"
+  }
+}

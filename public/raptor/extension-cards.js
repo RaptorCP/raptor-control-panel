@@ -1,0 +1,1 @@
+(() => {function apply(){if(!/^\/admin\/extensions\/?$/.test(location.pathname))return;const card=document.querySelector('.extension-btn');const row=card&&card.closest('.row');if(row)row.classList.add('raptor-extension-grid');}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply,{once:true});else apply();})();

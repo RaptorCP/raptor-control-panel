@@ -1,0 +1,16 @@
+{
+  "name": "Raptor Panel",
+  "short_name": "Raptor",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17191d",
+  "theme_color": "#17191d",
+  "icons": [
+    {
+      "src": "/raptor/emblem.png",
+      "sizes": "1280x1280",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

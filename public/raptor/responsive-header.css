@@ -1,0 +1,109 @@
+/* Raptor responsive header and announcement — 20261205-width1 */
+#NavigationBar,
+#rd-announcement.rd-announcement {
+ box-sizing:border-box!important;
+ width:calc(100% - 32px)!important;
+ max-width:1440px!important;
+ min-width:0!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+}
+#NavigationBar {border-radius:12px;}
+#NavigationBar>div:has(>#logo) {
+ box-sizing:border-box!important;
+ width:100%!important;
+ max-width:100%!important;
+ min-width:0!important;
+ height:auto!important;
+ min-height:80px;
+ flex-wrap:wrap!important;
+ gap:12px!important;
+ padding:12px!important;
+}
+#NavigationBar #logo {flex:1 1 240px!important;min-width:0!important;max-width:100%!important;}
+#NavigationBar #logo>a {display:block;max-width:100%;white-space:normal!important;overflow-wrap:anywhere;}
+#NavigationBar #logo+div {
+ display:flex!important;flex:0 1 auto!important;flex-wrap:wrap!important;
+ min-width:0!important;max-width:100%!important;height:auto!important;gap:6px!important;
+}
+#rd-announcement.rd-announcement {overflow:hidden!important;}
+#rd-announcement .rd-ticker {box-sizing:border-box;max-width:100%;min-width:0;}
+#rd-announcement .rd-ticker-window {flex:1 1 0%;width:0;min-width:0;max-width:100%;overflow:hidden;}
+#rd-announcement .rd-ticker-track {max-width:none;}
+@media(max-width:600px){
+ #NavigationBar,#rd-announcement.rd-announcement {width:calc(100% - 20px)!important;}
+ #NavigationBar>div:has(>#logo) {padding:10px!important;gap:10px!important;}
+ #NavigationBar #logo {flex-basis:100%!important;}
+ #NavigationBar #logo+div {justify-content:flex-start!important;}
+ #rd-announcement.rd-announcement {padding:10px 12px!important;}
+}
+
+#NavigationBar #logo>a {
+  display:flex!important;
+  align-items:center!important;
+  gap:16px!important;
+}
+#NavigationBar #logo>a::before {
+  flex-shrink:0!important;
+}
+
+/* Raptor dashboard aligned width v1 */
+html[data-rd-scope="client"] #app div:has(> header.raptor-hero) {
+ box-sizing:border-box!important;
+ width:calc(100% - 32px)!important;
+ max-width:1440px!important;
+ min-width:0!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+}
+html[data-rd-scope="client"] #app .raptor-hero,
+html[data-rd-scope="client"] #app .raptor-server-grid {
+ box-sizing:border-box!important;
+ width:100%!important;
+ max-width:none!important;
+ min-width:0!important;
+ margin-left:0!important;
+ margin-right:0!important;
+}
+html[data-rd-scope="client"] #app .raptor-server-grid {
+ display:grid!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:20px!important;
+}
+html[data-rd-scope="client"] #app .raptor-server-grid > a {
+ box-sizing:border-box!important;min-width:0!important;width:100%!important;
+}
+@media(max-width:767px){
+ html[data-rd-scope="client"] #app .raptor-server-grid {grid-template-columns:minmax(0,1fr)!important;}
+}
+@media(max-width:600px){
+ html[data-rd-scope="client"] #app div:has(> header.raptor-hero) {width:calc(100% - 20px)!important;}
+}
+
+/* Raptor Account navigation aligned width */
+html[data-rd-scope="client"] #SubNavigation:not(.raptor-server-menu):not(:has(a[href^="/server/"])) {
+    box-sizing: border-box !important;
+    width: calc(100% - 32px) !important;
+    max-width: 1440px !important;
+    min-width: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    border-radius: 12px !important;
+    overflow-x: auto !important;
+}
+
+html[data-rd-scope="client"] #SubNavigation:not(.raptor-server-menu):not(:has(a[href^="/server/"])) > div {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+@media (max-width: 600px) {
+    html[data-rd-scope="client"] #SubNavigation:not(.raptor-server-menu):not(:has(a[href^="/server/"])) {
+        width: calc(100% - 20px) !important;
+    }
+}
+

@@ -1,0 +1,14 @@
+@extends('layouts.admin')
+@section('title','Minecraft marketplace')
+@section('content-header')<h1>Minecraft marketplace</h1>@endsection
+@section('content')
+<div class="raptor-banner"><h2>Expand your world.</h2><p>Administrator installs from Modrinth, Hangar and Spiget. Stop your server first. Back up the server, review dependencies and remove old plugin versions yourself. Installs never start the server automatically.</p></div>
+@if(session('raptor_notice'))<div class="alert alert-info">{{ session('raptor_notice') }}</div>@endif
+@if($errors->any())<div class="alert alert-danger">{{ $errors->first() }}</div>@endif
+@if($error)<div class="alert alert-warning">{{ $error }}</div>@endif
+@if($report)<div class="raptor-tool"><span class="raptor-badge {{ $report['status'] }}">{{ $report['status'] }}</span> {{ $report['detail'] }}</div>@endif
+<form class="raptor-tool" method="get"><label>Provider<select name="provider">@foreach(['modrinth','hangar','spiget'] as $p)<option {{ $p===$provider?'selected':'' }}>{{ $p }}</option>@endforeach</select></label><label>Search<input name="q" value="{{ request('q') }}" required></label><button class="btn btn-primary">Search projects</button></form>
+<div class="raptor-tools-grid">@foreach($projects as $project)<form class="raptor-tool" method="get"><h3>{{ $project['name'] }}</h3><input type="hidden" name="provider" value="{{ $provider }}"><input type="hidden" name="project" value="{{ $project['id'] }}"><label>Target server<select name="server">@foreach($servers as $server)<option value="{{ $server->id }}">{{ $server->name }}</option>@endforeach</select></label><label>Server software<select name="loader">@foreach(['paper','spigot','bukkit','fabric','forge','neoforge','quilt','velocity','waterfall'] as $loader)<option>{{ $loader }}</option>@endforeach</select></label><label>Minecraft version (proxy software version for Velocity/Waterfall)<input name="game" placeholder="1.21.1" required></label><button class="btn btn-primary">Find versions</button></form>@endforeach</div>
+@if(request('project')&&!$versions&&!$error)<div class="alert alert-warning">No hosted JAR versions matched. Check the loader and version; Hangar searches the latest 25 releases.</div>@endif
+<div class="raptor-tools-grid">@foreach($versions as $v)<form method="post" class="raptor-tool">@csrf<h3>{{ $v['version'] }}</h3><p>/{{ $v['directory'] }}/{{ $v['file'] }}</p><span class="raptor-badge {{ $v['hash']?'ok':'warning' }}">{{ $v['hash']?'Checksum provided':'No publisher checksum' }}</span><p>{{ $v['warning'] }}</p><pre>{{ $v['dependencies'] }}</pre><input type="hidden" name="token" value="{{ $v['token'] }}"><label><input type="checkbox" name="confirm" value="1" required> I have reviewed compatibility, trust this publisher and will install required dependencies.</label><button class="btn btn-primary">Install this version</button></form>@endforeach</div>
+@endsection

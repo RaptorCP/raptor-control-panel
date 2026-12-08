@@ -1,0 +1,7 @@
+@extends('layouts.admin')
+@section('title','API explorer')
+@section('content-header')<h1>API explorer</h1>@endsection
+@section('content')
+<div class="raptor-banner"><h2>Explore. Test. Integrate.</h2><p>Documented core endpoints, using your panel’s existing API permissions. Client keys use account permissions; Application keys use the scopes granted in Application API. Keys stay in this page’s memory and are sent only to this panel.</p></div>
+<div class="raptor-tools-grid"><div class="raptor-tool"><label>Endpoint<select id="api-endpoint"></select></label><p id="api-description"></p><label>Bearer API key<input type="password" id="api-key" autocomplete="off" spellcheck="false"></label><button type="button" id="api-clear" class="btn btn-default">Clear key</button><div id="api-params"></div><label>Query parameters (JSON object)<textarea id="api-query">{}</textarea></label><label>JSON body<textarea id="api-body" rows="8">{}</textarea></label><p>Responses: 200/201 success, 204 no content, 401 invalid credentials, 403 missing permissions, 404 missing resource, 422 validation error, 429 rate limit. Lists support page and per_page where implemented.</p><button id="api-send" class="btn btn-primary">Send request</button><button id="api-spec" class="btn btn-default">Download OpenAPI document</button></div><div class="raptor-tool"><h3>Response</h3><pre id="api-output" aria-live="polite">Choose an endpoint. Nothing runs until you click Send request.</pre></div></div><script defer src="/raptor/explorer.js?v=0.3"></script>
+@endsection

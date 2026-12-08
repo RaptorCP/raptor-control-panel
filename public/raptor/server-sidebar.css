@@ -1,0 +1,263 @@
+/* No links are moved or cloned: native React and Blueprint routing stays intact. */
+@media(min-width:1000px){#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])){float:left;position:sticky;top:16px;width:214px!important;margin:20px 0 24px 20px;max-height:calc(100vh - 32px);overflow:auto!important;border:1px solid #35425c;border-radius:16px;background:#172135!important;padding:10px!important;z-index:20}#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"]))>div{display:flex!important;flex-direction:column!important;align-items:stretch!important;max-width:none!important;padding:0!important}#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a{display:block!important;margin:3px 0!important;padding:11px 13px!important;white-space:normal!important;border-radius:9px!important;color:#dce3f4}#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a.active{background:#493020!important;box-shadow:inset 3px 0 #ff932f!important;color:#ffc98d!important}#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"]))~*{margin-left:254px!important;margin-right:20px!important;max-width:calc(100% - 274px)!important}#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:hover{background:#2b304c!important}}
+@media(max-width:999px){#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])){overflow-x:auto!important}#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"]))>div{display:flex!important;flex-wrap:nowrap!important}#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a{flex-shrink:0}}
+
+/* Keep navigation beside the console within the same centred workspace. */
+@media (min-width: 1000px) {
+ #SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) {
+  margin-top:40px!important;
+  margin-left:max(20px,calc((100% - 1440px)/2))!important;
+  width:214px!important;box-sizing:border-box;
+ }
+ #SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) ~ * {
+  margin-left:calc(max(20px,(100% - 1440px)/2) + 230px)!important;
+  margin-right:max(20px,calc((100% - 1440px)/2))!important;
+  width:auto!important;max-width:1210px!important;
+ }
+}
+
+/* RAPTOR COLOURED SERVER MENU START */
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a {
+    --raptor-menu-colour: #475569;
+    background: var(--raptor-menu-colour) !important;
+    color: #ffffff !important;
+    border-radius: 9px !important;
+    padding: 12px 14px !important;
+    margin: 4px 0 !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15) !important;
+    transition: filter 180ms ease,
+                box-shadow 180ms ease !important;
+    text-decoration: none !important;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+1) {
+    --raptor-menu-colour: #2563eb;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+2) {
+    --raptor-menu-colour: #0891b2;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+3) {
+    --raptor-menu-colour: #9333ea;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+4) {
+    --raptor-menu-colour: #a16207;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+5) {
+    --raptor-menu-colour: #16a34a;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+6) {
+    --raptor-menu-colour: #ea580c;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+7) {
+    --raptor-menu-colour: #0d9488;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+8) {
+    --raptor-menu-colour: #dc2626;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+9) {
+    --raptor-menu-colour: #475569;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+10) {
+    --raptor-menu-colour: #db2777;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+11) {
+    --raptor-menu-colour: #b45309;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+12) {
+    --raptor-menu-colour: #4f46e5;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+13) {
+    --raptor-menu-colour: #7e22ce;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+14) {
+    --raptor-menu-colour: #0369a1;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+15) {
+    --raptor-menu-colour: #be123c;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+16) {
+    --raptor-menu-colour: #047857;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+17) {
+    --raptor-menu-colour: #6d28d9;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+18) {
+    --raptor-menu-colour: #c2410c;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+19) {
+    --raptor-menu-colour: #4338ca;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:nth-of-type(20n+20) {
+    --raptor-menu-colour: #0f766e;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/files"] {
+    --raptor-menu-colour: #0891b2;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/databases"] {
+    --raptor-menu-colour: #9333ea;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/schedules"] {
+    --raptor-menu-colour: #a16207;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/users"] {
+    --raptor-menu-colour: #16a34a;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/backups"] {
+    --raptor-menu-colour: #ea580c;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/network"] {
+    --raptor-menu-colour: #0d9488;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/startup"] {
+    --raptor-menu-colour: #dc2626;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/settings"] {
+    --raptor-menu-colour: #475569;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/activity"] {
+    --raptor-menu-colour: #db2777;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/fivem"] {
+    --raptor-menu-colour: #b45309;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href$="/importer"] {
+    --raptor-menu-colour: #4f46e5;
+}
+
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[href^="/admin/servers/"] {
+    --raptor-menu-colour: #7e22ce;
+}
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:hover {
+    background: var(--raptor-menu-colour) !important;
+    filter: brightness(1.18);
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25) !important;
+}
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a.active,
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[aria-current="page"] {
+    background: var(--raptor-menu-colour) !important;
+    color: #ffffff !important;
+    filter: brightness(1.15);
+    box-shadow:
+        inset 4px 0 0 #ffffff,
+        inset 0 0 0 1px rgba(255,255,255,0.5),
+        0 4px 12px rgba(0,0,0,0.25) !important;
+}
+
+#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:focus-visible {
+    outline: 2px solid #ffffff !important;
+    outline-offset: -3px;
+}
+
+@media(min-width:1000px) {
+    #SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) > div {
+        gap: 3px !important;
+    }
+
+    #SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a {
+        min-height: 42px;
+    }
+}
+
+@media(max-width:999px) {
+    #SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a {
+        margin: 4px !important;
+        white-space: nowrap !important;
+    }
+}
+
+/* RAPTOR COLOURED SERVER MENU END */
+
+
+/* RAPTOR SIDEBAR THEME OVERRIDE START */
+
+html body #SubNavigation#SubNavigation#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a,
+html body #SubNavigation#SubNavigation#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a.active,
+html body #SubNavigation#SubNavigation#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[aria-current="page"],
+html body #SubNavigation#SubNavigation#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:hover {
+    background: var(--raptor-menu-colour, #475569) !important;
+    background-color: var(--raptor-menu-colour, #475569) !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border-radius: 9px !important;
+    border: 1px solid rgba(255,255,255,0.18) !important;
+}
+
+html body #SubNavigation#SubNavigation#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a:hover {
+    filter: brightness(1.18) !important;
+}
+
+html body #SubNavigation#SubNavigation#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a.active,
+html body #SubNavigation#SubNavigation#SubNavigation:is(.raptor-server-menu,:has(a[href^="/server/"])) a[aria-current="page"] {
+    filter: brightness(1.15) !important;
+    box-shadow: inset 4px 0 0 #ffffff,
+                inset 0 0 0 1px rgba(255,255,255,0.5) !important;
+}
+
+/* RAPTOR SIDEBAR THEME OVERRIDE END */

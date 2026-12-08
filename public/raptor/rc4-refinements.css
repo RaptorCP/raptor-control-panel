@@ -1,0 +1,30 @@
+
+/* RC4 dashboard refinements */
+.raptor-live-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important}
+.raptor-live-tile{display:flex!important;flex-direction:column;padding:24px!important;min-width:0}
+.raptor-live-heading{display:flex;align-items:center;gap:14px}.raptor-live-heading h3{font-size:21px!important;margin:0!important;font-weight:700}.raptor-live-heading>i{font-size:27px!important;margin:0!important}
+.raptor-live-rows{margin:14px 0;padding:10px 0;border-block:1px solid #ffffff25;flex:1}.raptor-live-row{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;margin:4px 0;background:#0003;border-radius:7px;font-size:14px}.raptor-live-row strong{text-align:right}.raptor-live-footer{display:flex;justify-content:space-between;align-items:center;font-weight:700}.raptor-live-footer i{margin:0!important}
+.raptor-release-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:20px}.raptor-release-grid strong{display:block;color:#4ade80!important;font-size:22px;margin-top:8px}
+@media(max-width:800px){.raptor-live-grid,.raptor-release-grid{grid-template-columns:1fr!important}}
+#NavigationBar #logo>a{display:flex!important;align-items:center!important;gap:12px!important;line-height:1.2!important}#NavigationBar #logo>a::before{width:44px!important;height:44px!important;flex:0 0 44px!important}
+html body .raptor-hero .raptor-mark,html body .raptor-banner::after{top:50%!important;transform:translateY(-50%)}
+html[data-rd-scope="client"] body #raptor-shop-entry{box-sizing:border-box!important;width:calc(100% - 32px)!important;max-width:1440px!important;margin-left:auto!important;margin-right:auto!important;padding-right:0!important}
+html[data-rd-scope="client"] body #raptor-shop-entry>a{background:var(--rd-sidebar,#171c30)!important;border:1px solid var(--rd-border,#555)!important;color:var(--rd-text,#fff)!important;border-radius:12px!important}
+@media(max-width:600px){html[data-rd-scope="client"] body #raptor-shop-entry{width:calc(100% - 20px)!important}}
+html body #app .raptor-server-grid>a:has(>.status-bar)>div:not(.status-bar):not([class*="background"]){position:relative;background:rgba(8,12,24,.40)!important;border:1px solid #ffffff20;border-radius:12px;padding:12px;color:#fff!important;text-shadow:0 1px 4px #000;font-weight:600}
+html body #app .raptor-server-grid>a:has(>.status-bar) p{color:#fff!important;text-shadow:0 1px 4px #000}
+html body #app .raptor-server-grid>a:has(>.status-bar) .icon{color:#fff!important}
+.raptor-server-filter{display:flex;align-items:center;gap:12px;background:var(--rd-sidebar,#171c30);border:1px solid var(--rd-border,#555);padding:12px 16px;border-radius:12px;width:fit-content;margin-left:auto;margin-bottom:14px}.raptor-server-filter p{color:#fff!important;font-weight:700;font-size:13px!important;margin:0!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+1)>a>i.fa{color:#93c5fd!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+2)>a>i.fa{color:#4ade80!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+3)>a>i.fa{color:#fbbf24!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+4)>a>i.fa{color:#c4b5fd!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+5)>a>i.fa{color:#fb923c!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+6)>a>i.fa{color:#67e8f9!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+7)>a>i.fa{color:#f9a8d4!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+8)>a>i.fa{color:#a5b4fc!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+9)>a>i.fa{color:#fca5a5!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+10)>a>i.fa{color:#bef264!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+11)>a>i.fa{color:#fdba74!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li:nth-child(12n+12)>a>i.fa{color:#e9d5ff!important;background:#111827!important}
+html body.raptor-studio #raptor-navigation .sidebar-menu>li>a>i.fa::before{color:inherit!important}

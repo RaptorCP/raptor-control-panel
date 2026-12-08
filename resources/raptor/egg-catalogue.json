@@ -1,0 +1,1871 @@
+{
+  "aliases": {
+    "arclight": "Minecraft",
+    "attack of the b-team": "Minecraft",
+    "blightfall": "Minecraft",
+    "canvasmc": "Minecraft",
+    "cuberite": "Minecraft",
+    "curseforge generic": "Minecraft",
+    "fabric": "Minecraft",
+    "folia": "Minecraft",
+    "forge enhanced": "Minecraft",
+    "forge minecraft": "Minecraft",
+    "ftb server": "Minecraft",
+    "glowstone": "Minecraft",
+    "gomint": "Minecraft",
+    "hexxit": "Minecraft",
+    "krypton": "Minecraft",
+    "levilamina": "Minecraft",
+    "liteloader bedrock dedicated server": "Minecraft",
+    "magma": "Minecraft",
+    "minecraft: java edition modpack installer": "Minecraft",
+    "modrinth generic": "Minecraft",
+    "mohistmc": "Minecraft",
+    "neoforge": "Minecraft",
+    "nukkit": "Minecraft",
+    "paper": "Minecraft",
+    "pocketminemp": "Minecraft",
+    "powernukkitx": "Minecraft",
+    "purpur": "Minecraft",
+    "purpur-geyser-floodgate": "Minecraft",
+    "quilt": "Minecraft",
+    "spigot": "Minecraft",
+    "sponge (spongevanilla)": "Minecraft",
+    "spongeforge": "Minecraft",
+    "spongevanilla": "Minecraft",
+    "tekkit": "Minecraft",
+    "tekkit 2": "Minecraft",
+    "tekkit classic": "Minecraft",
+    "tekkit legends": "Minecraft",
+    "tekkit smp": "Minecraft",
+    "the 1.12.2 pack": "Minecraft",
+    "the 1.7.10 pack": "Minecraft",
+    "vanilla bedrock": "Minecraft",
+    "vanilla bedrock arm64": "Minecraft",
+    "vanilla minecraft": "Minecraft",
+    "vanillacord": "Minecraft",
+    "bungeecord": "Minecraft Proxies",
+    "limbo": "Minecraft Proxies",
+    "nanolimbo": "Minecraft Proxies",
+    "travertine": "Minecraft Proxies",
+    "velocity": "Minecraft Proxies",
+    "viaaas": "Minecraft Proxies",
+    "waterdog pe": "Minecraft Proxies",
+    "waterfall": "Minecraft Proxies",
+    "rust": "Rust",
+    "rust - depotdownloader": "Rust",
+    "rust autowipe": "Rust",
+    "rust staging": "Rust",
+    "ark: survival evolved": "ARK: Survival Evolved",
+    "hytale": "Hytale",
+    "hytale (dedicated server) - en": "Hytale",
+    "palworld": "Palworld",
+    "palworld proton": "Palworld",
+    "valheim": "Valheim",
+    "valheim  bepinex": "Valheim",
+    "valheim plus mod": "Valheim",
+    "terraria vanilla": "Terraria",
+    "tmodloader": "Terraria",
+    "tshock": "Terraria",
+    "tshock legacy": "Terraria",
+    "factorio": "Factorio",
+    "factorio arm64": "Factorio",
+    "factorio-modupdate": "Factorio",
+    "clusterio": "Factorio",
+    "assetto corsa": "Assetto Corsa",
+    "assetto corsa (freeroam + ai)": "Assetto Corsa",
+    "space engineers": "Space Engineers",
+    "space engineers - torch server": "Space Engineers",
+    "mordhau": "Mordhau",
+    "mordhau wine": "Mordhau",
+    "stationeers": "Stationeers",
+    "stationeers (bepinex)": "Stationeers",
+    "v rising": "V Rising",
+    "v rising bepinex": "V Rising",
+    "scp:sl": "SCP: Secret Laboratory",
+    "scp:sl - exiled": "SCP: Secret Laboratory",
+    "farming simulator 22 / 25": "Farming Simulator",
+    "farming simulator 25 - pterodactyl compatibility": "Farming Simulator",
+    "fs25 dedicated server": "Farming Simulator",
+    "counter strike 1.6 - rehlds": "Counter-Strike 1.6",
+    "counter strike 1.6 - vanilla": "Counter-Strike 1.6",
+    "openra": "OpenRA",
+    "openra - dune2000": "OpenRA",
+    "openra - red alert": "OpenRA",
+    "openra - tiberian dawn": "OpenRA",
+    "rimworld together": "RimWorld",
+    "rimworld: open world": "RimWorld",
+    "rising world java legacy": "Rising World",
+    "rising world unity": "Rising World",
+    "ksp - lmp": "Kerbal Space Program",
+    "ksp dmp": "Kerbal Space Program",
+    "garrys mod": "Garrys Mod",
+    "american truck simulator dedicated server": "American Truck Simulator",
+    "euro truck simulator 2 dedicated server": "Euro Truck Simulator 2",
+    "astroneer dedicated server": "Astroneer",
+    "icarus-dedicated": "Icarus",
+    "beammp servers": "BeamNG Multiplayer",
+    "kissmp server": "BeamNG Multiplayer",
+    "teamspeak3 server": "TeamSpeak",
+    "teamspeak3 server arm64": "TeamSpeak",
+    "teamspeak6 server": "TeamSpeak",
+    "teamspeak6 server arm64": "TeamSpeak",
+    "5e tools": "Bots & Applications",
+    "aoede": "Bots & Applications",
+    "bastion": "Bots & Applications",
+    "big brother bot": "Bots & Applications",
+    "code-server": "Bots & Applications",
+    "corpbot": "Bots & Applications",
+    "dynamica": "Bots & Applications",
+    "folding@home": "Bots & Applications",
+    "forgejo": "Bots & Applications",
+    "fragbot": "Bots & Applications",
+    "game server watcher": "Bots & Applications",
+    "gitea": "Bots & Applications",
+    "grafana": "Bots & Applications",
+    "haste-server": "Bots & Applications",
+    "jmusicbot": "Bots & Applications",
+    "jts3servermod": "Bots & Applications",
+    "languagetool": "Bots & Applications",
+    "lavalink": "Bots & Applications",
+    "loki": "Bots & Applications",
+    "muse": "Bots & Applications",
+    "owncast.online": "Bots & Applications",
+    "parkertron": "Bots & Applications",
+    "phantombot": "Bots & Applications",
+    "pixel-bot": "Bots & Applications",
+    "prometheus": "Bots & Applications",
+    "rathole": "Bots & Applications",
+    "red": "Bots & Applications",
+    "ree6": "Bots & Applications",
+    "reposilite": "Bots & Applications",
+    "sinusbot": "Bots & Applications",
+    "sogebot": "Bots & Applications",
+    "ts3 manager": "Bots & Applications",
+    "uptime kuma": "Bots & Applications",
+    "yarr": "Bots & Applications",
+    "foundry vtt": "Bots & Applications",
+    "bettercrewlink server": "Bots & Applications",
+    "elasticsearch": "Databases & Storage",
+    "mariadb": "Databases & Storage",
+    "meilisearch": "Databases & Storage",
+    "minio s3": "Databases & Storage",
+    "mongodb 7": "Databases & Storage",
+    "mongodb 8": "Databases & Storage",
+    "nats": "Databases & Storage",
+    "nextcloud": "Databases & Storage",
+    "postgres 13": "Databases & Storage",
+    "postgres 14": "Databases & Storage",
+    "postgres 15": "Databases & Storage",
+    "postgres 16": "Databases & Storage",
+    "postgres 17": "Databases & Storage",
+    "rabbitmq": "Databases & Storage",
+    "redis-5": "Databases & Storage",
+    "redis-6": "Databases & Storage",
+    "redis-7": "Databases & Storage",
+    "rethinkdb": "Databases & Storage",
+    "sftp storage share": "Databases & Storage",
+    "bun": "Application Runtimes",
+    "chrome nodejs egg": "Application Runtimes",
+    "dart generic": "Application Runtimes",
+    "deno generic": "Application Runtimes",
+    "elixir": "Application Runtimes",
+    "generic c#": "Application Runtimes",
+    "generic java": "Application Runtimes",
+    "golang generic": "Application Runtimes",
+    "html": "Application Runtimes",
+    "luvit generic": "Application Runtimes",
+    "node.js": "Application Runtimes",
+    "node.js generic": "Application Runtimes",
+    "nodemon": "Application Runtimes",
+    "python generic": "Application Runtimes",
+    "rust generic": "Application Runtimes",
+    "wine generic": "Application Runtimes",
+    "7 days to die": "7 Days To Die",
+    "abiotic factor": "Abiotic Factor",
+    "aloft": "Aloft",
+    "alt:v": "alt:V",
+    "america's army: proving grounds": "America's Army: Proving Grounds",
+    "among us - impostor server": "Among Us - Impostor Server",
+    "archean": "Archean",
+    "ark: survival ascended": "ARK: Survival Ascended",
+    "arma 3": "Arma 3",
+    "arma reforger": "Arma Reforger",
+    "aska": "Aska",
+    "assaultcube": "AssaultCube",
+    "astro colony": "Astro Colony",
+    "automobilista 2": "Automobilista 2",
+    "avorion": "Avorion",
+    "banana shooter": "Banana Shooter",
+    "barotrauma": "Barotrauma",
+    "battalion: legacy": "BATTALION: Legacy",
+    "black mesa": "Black Mesa",
+    "brickadia": "Brickadia",
+    "carrier command 2": "Carrier Command 2",
+    "citadel: forged with fire": "Citadel: Forged with Fire",
+    "classicube(mgc)": "ClassiCube(MGC)",
+    "clone hero": "Clone Hero",
+    "colony survival": "Colony Survival",
+    "conan exiles": "Conan Exiles",
+    "conan exiles enhanced": "Conan Exiles Enhanced",
+    "contagion": "Contagion",
+    "core keeper": "Core Keeper",
+    "counter-strike 2": "Counter-Strike 2",
+    "counter-strike: global offensive": "Counter-Strike: Global Offensive",
+    "counter-strike: source": "Counter-Strike: Source",
+    "craftopia": "Craftopia",
+    "cryofall": "CryoFall",
+    "cs2d": "CS2D",
+    "cube 2: sauerbraten": "Cube 2: Sauerbraten",
+    "cubic odyssey": "Cubic Odyssey",
+    "custom hlds engine game": "Custom HLDS Engine Game",
+    "custom rehlds engine game": "Custom ReHLDS Engine Game",
+    "custom source engine game": "Custom Source Engine Game",
+    "dayz": "DayZ",
+    "ddnet": "DDNet",
+    "ddracenetwork": "DDRaceNetwork",
+    "dead matter": "Dead Matter",
+    "don't starve together": "Don't Starve Together",
+    "eco": "Eco",
+    "empyrion: galactic survival": "Empyrion: Galactic Survival",
+    "enshrouded": "Enshrouded",
+    "et legacy": "ET Legacy",
+    "fivem": "FiveM",
+    "fof": "Fof",
+    "fortresscraft evolved": "Fortresscraft Evolved",
+    "foundry": "Foundry",
+    "frozen flame": "Frozen Flame",
+    "grand theft auto connected": "Grand Theft Auto Connected",
+    "ground branch": "Ground Branch",
+    "half-life 2: deathmatch": "Half-Life 2: Deathmatch",
+    "hogwarp": "Hogwarp",
+    "holdfast naw": "Holdfast NaW",
+    "humanitz": "HumanitZ",
+    "hurtworld": "Hurtworld",
+    "insurgency": "Insurgency",
+    "insurgency: sandstorm": "Insurgency: Sandstorm",
+    "iosoccer server": "Iosoccer server",
+    "iw4x": "IW4x",
+    "just cause 3 multiplayer": "Just Cause 3 Multiplayer",
+    "killing floor 2": "Killing Floor 2",
+    "lac-online public server": "LAC-Online Public Server",
+    "leaguesandbox": "LeagueSandbox",
+    "left 4 dead": "Left 4 Dead",
+    "left 4 dead 2": "Left 4 Dead 2",
+    "longvinter": "Longvinter",
+    "midnight ghost hunt": "Midnight Ghost Hunt",
+    "mindustry": "Mindustry",
+    "minetest": "Minetest",
+    "modiverse": "Modiverse",
+    "mohaa": "mohaa",
+    "mount & blade ii: bannerlord": "Mount & Blade II: Bannerlord",
+    "multi theft auto": "Multi Theft Auto",
+    "mumble server": "Mumble Server",
+    "myth of empires": "Myth of Empires",
+    "nazi zombies: portable": "Nazi Zombies: Portable",
+    "necesse": "Necesse",
+    "neosvr": "NeosVR",
+    "neverwinter nights: enhanced edition": "Neverwinter Nights: Enhanced Edition",
+    "night of the dead": "Night Of The Dead",
+    "nightingale": "Nightingale",
+    "nmrih": "nmrih",
+    "no love lost": "No Love Lost",
+    "no one survived": "No One Survived",
+    "nova-life: amboise": "Nova-Life: Amboise",
+    "nuclear option": "Nuclear Option",
+    "onset": "Onset",
+    "open fortress": "Open Fortress",
+    "openarena": "OpenArena",
+    "openmp": "OpenMP",
+    "openrct2": "OpenRCT2",
+    "openttd server": "OpenTTD Server",
+    "operation harsh doorstop": "Operation Harsh Doorstop",
+    "path of titans": "Path Of Titans",
+    "pavlov vr": "Pavlov VR",
+    "pixark": "PixARK",
+    "plains of pain": "Plains of Pain",
+    "portal knights": "Portal Knights",
+    "post scriptum": "Post Scriptum",
+    "project zomboid": "Project Zomboid",
+    "puck": "Puck",
+    "quake live": "Quake Live",
+    "r5reloaded": "R5Reloaded",
+    "rage.mp": "Rage.MP",
+    "ragecoop": "RageCOOP",
+    "redm": "RedM",
+    "renown": "Renown",
+    "resonite": "Resonite",
+    "risk of rain 2": "Risk of Rain 2",
+    "romestead": "Romestead",
+    "sa-mp": "SA-MP",
+    "satisfactory": "Satisfactory",
+    "scum": "SCUM",
+    "smalland: survive the wilds": "Smalland: Survive the Wilds",
+    "solace crafting": "Solace Crafting",
+    "soldat": "Soldat",
+    "soldat 2": "Soldat 2",
+    "sonic robo blast 2": "Sonic Robo Blast 2",
+    "sons of the forest": "Sons Of The Forest",
+    "soulmask": "Soulmask",
+    "sourcecoop": "SourceCoop",
+    "spacestation 14": "Spacestation 14",
+    "squad": "Squad",
+    "starbound": "Starbound",
+    "starmade": "starmade",
+    "starrupture wine": "StarRupture Wine",
+    "stay in tarkov": "Stay In Tarkov",
+    "stormworks: build and rescue": "Stormworks: Build and Rescue",
+    "subnautica": "Subnautica",
+    "sunkenland": "Sunkenland",
+    "supertuxkart": "SuperTuxKart",
+    "sven co-op": "Sven Co-op",
+    "swords 'n magic and stuff": "Swords 'n Magic and Stuff",
+    "tachyon": "Tachyon",
+    "team fortress 2": "Team Fortress 2",
+    "team fortress 2 classic": "Team Fortress 2 Classic",
+    "teeworlds": "Teeworlds",
+    "terratech worlds": "TerraTech Worlds",
+    "the forest": "The Forest",
+    "the front": "The Front",
+    "the isle": "The Isle",
+    "the lord of the rings: return to moria": "The Lord of the Rings: Return to Moria",
+    "tower unite": "Tower Unite",
+    "trackmania": "Trackmania",
+    "unturned": "Unturned",
+    "urban terror": "Urban Terror",
+    "vein": "VEIN",
+    "veloren": "Veloren",
+    "vintage story": "Vintage Story",
+    "voyagers of nera": "Voyagers of Nera",
+    "windrose": "Windrose",
+    "wurm unlimited": "Wurm Unlimited",
+    "xonotic": "Xonotic",
+    "zandronum": "Zandronum"
+  },
+  "benchmarks": {
+    "7 Days To Die": {
+      "amount": 880,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Abiotic Factor": {
+      "amount": 399,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "ARK: Survival Evolved": {
+      "amount": 999,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Arma 3": {
+      "amount": 999,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Arma Reforger": {
+      "amount": 999,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Assetto Corsa": {
+      "amount": 368,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Conan Exiles": {
+      "amount": 1099,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "DayZ": {
+      "amount": 1099,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Eco": {
+      "amount": 799,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Enshrouded": {
+      "amount": 629,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Factorio": {
+      "amount": 750,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "FiveM": {
+      "amount": 799,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Hytale": {
+      "amount": 912,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Icarus": {
+      "amount": 860,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Minecraft": {
+      "amount": 190,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Palworld": {
+      "amount": 999,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Project Zomboid": {
+      "amount": 950,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Rising World": {
+      "amount": 599,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Rust": {
+      "amount": 999,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Satisfactory": {
+      "amount": 950,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "SCUM": {
+      "amount": 1050,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Soulmask": {
+      "amount": 1200,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Space Engineers": {
+      "amount": 899,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Terraria": {
+      "amount": 599,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "The Isle": {
+      "amount": 999,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "V Rising": {
+      "amount": 1085,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Valheim": {
+      "amount": 1172,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "VEIN": {
+      "amount": 1050,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Windrose": {
+      "amount": 840,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "GTXGaming",
+      "url": "https://www.gtxgaming.co.uk/game-servers/",
+      "checked": "2026-12-05",
+      "note": "Advertised starting price; resources, tax and promotional terms need checking. Not a per-slot or per-GB rate and not an automatic selling price."
+    },
+    "Barotrauma": {
+      "amount": 600,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "Gaming Deluxe",
+      "url": "https://www.gamingdeluxe.co.uk/barotrauma-server-hosting/",
+      "checked": "2026-12-05",
+      "note": "Starting package; resources and tax must be reviewed. Not a universal per-slot rate."
+    },
+    "Foundry": {
+      "amount": 680,
+      "currency": "GBP",
+      "basis": "starting monthly package",
+      "provider": "Gaming Deluxe",
+      "url": "https://www.gamingdeluxe.co.uk/foundry-server-hosting/",
+      "checked": "2026-12-05",
+      "note": "Starting package; resources and tax must be reviewed. Not a universal per-slot rate."
+    }
+  },
+  "artwork": {
+    "7 Days To Die": {
+      "status": "matched",
+      "name": "7 Days to Die",
+      "steam_app_id": 251570,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_231x87.jpg?t=1796335623",
+      "store_url": "https://store.steampowered.com/app/251570/",
+      "image_path": "/raptor/shop/catalogue/e5dcea21b10cffd4887c.jpg"
+    },
+    "ARK: Survival Ascended": {
+      "status": "matched",
+      "name": "ARK: Survival Ascended",
+      "steam_app_id": 2399830,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/dce348bb9faef2c1973d04aa8a87bff18e29699b/capsule_231x87.jpg?t=1793226168",
+      "store_url": "https://store.steampowered.com/app/2399830/",
+      "image_path": "/raptor/shop/catalogue/27d2a0205df1961fa3ae.jpg"
+    },
+    "ARK: Survival Evolved": {
+      "status": "matched",
+      "name": "ARK: Survival Evolved",
+      "steam_app_id": 346110,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/capsule_231x87.jpg?t=1793226330",
+      "store_url": "https://store.steampowered.com/app/346110/",
+      "image_path": "/raptor/shop/catalogue/ed00881b811cb5e454d4.jpg"
+    },
+    "Abiotic Factor": {
+      "status": "matched",
+      "name": "Abiotic Factor",
+      "steam_app_id": 427410,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/e9b8a70867b8a59bc7b7444176cdaa7e436df14b/capsule_231x87_alt_assets_7.jpg?t=1794854076",
+      "store_url": "https://store.steampowered.com/app/427410/",
+      "image_path": "/raptor/shop/catalogue/3dd15f98a2c7475b9b50.jpg"
+    },
+    "Aloft": {
+      "status": "matched",
+      "name": "Aloft",
+      "steam_app_id": 1660080,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660080/38acf569b05ff11d5771e5fd366863c44c6fa4aa/capsule_231x87.jpg?t=1795530055",
+      "store_url": "https://store.steampowered.com/app/1660080/",
+      "image_path": "/raptor/shop/catalogue/11cad9c5b97beaa8a97b.jpg"
+    },
+    "America's Army: Proving Grounds": {
+      "status": "matched",
+      "name": "America's Army: Proving Grounds",
+      "steam_app_id": 203290,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203290/capsule_231x87.jpg?t=1604338987",
+      "store_url": "https://store.steampowered.com/app/203290/",
+      "image_path": "/raptor/shop/catalogue/8718681ecdb35b2eb84d.jpg"
+    },
+    "American Truck Simulator": {
+      "status": "matched",
+      "name": "American Truck Simulator",
+      "steam_app_id": 270880,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/8809b200b3ebdd7fbcdbfdbe6c8f91b2c0ce93df/capsule_231x87.jpg?t=1794418935",
+      "store_url": "https://store.steampowered.com/app/270880/",
+      "image_path": "/raptor/shop/catalogue/41c0c73b6a2d61b5bdce.jpg"
+    },
+    "Among Us - Impostor Server": {
+      "status": "no exact artwork match"
+    },
+    "Application Runtimes": {
+      "status": "placeholder"
+    },
+    "Archean": {
+      "status": "matched",
+      "name": "Archean",
+      "steam_app_id": 2941660,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941660/capsule_231x87.jpg?t=1793038298",
+      "store_url": "https://store.steampowered.com/app/2941660/",
+      "image_path": "/raptor/shop/catalogue/2503a86b61f2ef787069.jpg"
+    },
+    "Arma 3": {
+      "status": "matched",
+      "name": "Arma 3",
+      "steam_app_id": 107410,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107410/capsule_231x87.jpg?t=1786458620",
+      "store_url": "https://store.steampowered.com/app/107410/",
+      "image_path": "/raptor/shop/catalogue/464177384b6472c280d7.jpg"
+    },
+    "Arma Reforger": {
+      "status": "matched",
+      "name": "Arma Reforger",
+      "steam_app_id": 1874880,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/capsule_231x87.jpg?t=1793882747",
+      "store_url": "https://store.steampowered.com/app/1874880/",
+      "image_path": "/raptor/shop/catalogue/c6d4393271b0b9e5995a.jpg"
+    },
+    "Aska": {
+      "status": "matched",
+      "name": "ASKA",
+      "steam_app_id": 1898300,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1898300/dd9708acf4996c2a4ad1896dc506db0bdccf9940/capsule_231x87.jpg?t=1793112853",
+      "store_url": "https://store.steampowered.com/app/1898300/",
+      "image_path": "/raptor/shop/catalogue/6f02b1f55377e0ccbe78.jpg"
+    },
+    "AssaultCube": {
+      "status": "no exact artwork match"
+    },
+    "Assetto Corsa": {
+      "status": "matched",
+      "name": "Assetto Corsa",
+      "steam_app_id": 244210,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/d63fc060c13548861637663b085339a4d9a37781/capsule_231x87.jpg?t=1793288663",
+      "store_url": "https://store.steampowered.com/app/244210/",
+      "image_path": "/raptor/shop/catalogue/8d25d5a4bbacbd23494a.jpg"
+    },
+    "Astro Colony": {
+      "status": "matched",
+      "name": "Astro Colony",
+      "steam_app_id": 1614550,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614550/bf263954831aa59d77a1f16bab43064e56cf5f03/capsule_231x87.jpg?t=1791879094",
+      "store_url": "https://store.steampowered.com/app/1614550/",
+      "image_path": "/raptor/shop/catalogue/7e5f8b93da92a34f2083.jpg"
+    },
+    "Astroneer": {
+      "status": "matched",
+      "name": "ASTRONEER",
+      "steam_app_id": 361420,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/e6322c0930655c479429223f28869058456345cc/capsule_231x87.jpg?t=1770767049",
+      "store_url": "https://store.steampowered.com/app/361420/",
+      "image_path": "/raptor/shop/catalogue/a99fd20dc971a1002fdd.jpg"
+    },
+    "Automobilista 2": {
+      "status": "matched",
+      "name": "Automobilista 2",
+      "steam_app_id": 1066890,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/capsule_231x87.jpg?t=1781533387",
+      "store_url": "https://store.steampowered.com/app/1066890/",
+      "image_path": "/raptor/shop/catalogue/a5afc7fb9744dbac5b05.jpg"
+    },
+    "Avorion": {
+      "status": "matched",
+      "name": "Avorion",
+      "steam_app_id": 445220,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/445220/capsule_231x87.jpg?t=1762761602",
+      "store_url": "https://store.steampowered.com/app/445220/",
+      "image_path": "/raptor/shop/catalogue/25cdc9edcff2f79dfe1e.jpg"
+    },
+    "BATTALION: Legacy": {
+      "status": "matched",
+      "name": "BATTALION: Legacy",
+      "steam_app_id": 489940,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489940/capsule_231x87.jpg?t=1660846889",
+      "store_url": "https://store.steampowered.com/app/489940/",
+      "image_path": "/raptor/shop/catalogue/b8c5ba71612999348f03.jpg"
+    },
+    "Banana Shooter": {
+      "status": "matched",
+      "name": "Banana Shooter",
+      "steam_app_id": 1949740,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949740/capsule_231x87.jpg?t=1790089761",
+      "store_url": "https://store.steampowered.com/app/1949740/",
+      "image_path": "/raptor/shop/catalogue/e9e0ad62b7ed5ae97418.jpg"
+    },
+    "Barotrauma": {
+      "status": "matched",
+      "name": "Barotrauma",
+      "steam_app_id": 602960,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/ab260d19b22c06a036d3c8ae7a82c1850e0b610e/capsule_231x87_alt_assets_23.jpg?t=1796221614",
+      "store_url": "https://store.steampowered.com/app/602960/",
+      "image_path": "/raptor/shop/catalogue/804a78c2912ec6286a05.jpg"
+    },
+    "BeamNG Multiplayer": {
+      "status": "matched",
+      "name": "BeamNG.drive",
+      "steam_app_id": 284160,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/727b938bf07eaf615baf2d9bb6ffebca1fa8b5d5/capsule_231x87.jpg?t=1792417797",
+      "store_url": "https://store.steampowered.com/app/284160/",
+      "image_path": "/raptor/shop/catalogue/52b67707da7c831e53a0.jpg"
+    },
+    "Black Mesa": {
+      "status": "matched",
+      "name": "Black Mesa",
+      "steam_app_id": 362890,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362890/9020f4ae093a571b9670276bd653470d2a048717/capsule_231x87.jpg?t=1796237417",
+      "store_url": "https://store.steampowered.com/app/362890/",
+      "image_path": "/raptor/shop/catalogue/c24a27debfffadb4ad17.jpg"
+    },
+    "Bots & Applications": {
+      "status": "placeholder"
+    },
+    "Brickadia": {
+      "status": "matched",
+      "name": "Brickadia",
+      "steam_app_id": 2199420,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199420/da67a0c05763289127f490858fc78d95908f186e/capsule_231x87.jpg?t=1788302404",
+      "store_url": "https://store.steampowered.com/app/2199420/",
+      "image_path": "/raptor/shop/catalogue/9dbbf7eef6f0e7617ca1.jpg"
+    },
+    "CS2D": {
+      "status": "matched",
+      "name": "CS2D",
+      "steam_app_id": 666220,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/666220/capsule_231x87.jpg?t=1787393976",
+      "store_url": "https://store.steampowered.com/app/666220/",
+      "image_path": "/raptor/shop/catalogue/b1cb6d0e12eabc14f66a.jpg"
+    },
+    "Carrier Command 2": {
+      "status": "matched",
+      "name": "Carrier Command 2",
+      "steam_app_id": 1489630,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489630/capsule_231x87.jpg?t=1772367494",
+      "store_url": "https://store.steampowered.com/app/1489630/",
+      "image_path": "/raptor/shop/catalogue/07222055c26dda981896.jpg"
+    },
+    "Citadel: Forged with Fire": {
+      "status": "matched",
+      "name": "Citadel: Forged with Fire",
+      "steam_app_id": 487120,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/487120/capsule_231x87.jpg?t=1666998453",
+      "store_url": "https://store.steampowered.com/app/487120/",
+      "image_path": "/raptor/shop/catalogue/69e9e6f535780bbe9bfd.jpg"
+    },
+    "ClassiCube(MGC)": {
+      "status": "no exact artwork match"
+    },
+    "Clone Hero": {
+      "status": "no exact artwork match"
+    },
+    "Colony Survival": {
+      "status": "matched",
+      "name": "Colony Survival",
+      "steam_app_id": 366090,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/366090/capsule_231x87.jpg?t=1787307261",
+      "store_url": "https://store.steampowered.com/app/366090/",
+      "image_path": "/raptor/shop/catalogue/0c98e2f2ce10a263a3d7.jpg"
+    },
+    "Conan Exiles": {
+      "status": "no exact artwork match"
+    },
+    "Conan Exiles Enhanced": {
+      "status": "matched",
+      "name": "Conan Exiles Enhanced",
+      "steam_app_id": 440900,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/374a2283e9154beb85ba88850578e1cbf1d1c169/capsule_231x87.jpg?t=1794495825",
+      "store_url": "https://store.steampowered.com/app/440900/",
+      "image_path": "/raptor/shop/catalogue/a726611fcf1fbb867e4f.jpg"
+    },
+    "Contagion": {
+      "status": "matched",
+      "name": "Contagion",
+      "steam_app_id": 238430,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238430/capsule_231x87.jpg?t=1746934221",
+      "store_url": "https://store.steampowered.com/app/238430/",
+      "image_path": "/raptor/shop/catalogue/bd1cbd171fababc205b2.jpg"
+    },
+    "Core Keeper": {
+      "status": "matched",
+      "name": "Core Keeper",
+      "steam_app_id": 1621690,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/5b19828e142f23d88e5213280d8e226408dabbbf/capsule_231x87.jpg?t=1796213683",
+      "store_url": "https://store.steampowered.com/app/1621690/",
+      "image_path": "/raptor/shop/catalogue/5c7f710abe2fa21b803a.jpg"
+    },
+    "Counter-Strike 1.6": {
+      "status": "no exact artwork match"
+    },
+    "Counter-Strike 2": {
+      "status": "matched",
+      "name": "Counter-Strike 2",
+      "steam_app_id": 730,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/942c04efaa5bc87afb6f2a97dbf17ac614c8a84d/capsule_231x87.jpg?t=1793054556",
+      "store_url": "https://store.steampowered.com/app/730/",
+      "image_path": "/raptor/shop/catalogue/4723c3518f50f231bce2.jpg"
+    },
+    "Counter-Strike: Global Offensive": {
+      "status": "no exact artwork match"
+    },
+    "Counter-Strike: Source": {
+      "status": "matched",
+      "name": "Counter-Strike: Source",
+      "steam_app_id": 240,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/capsule_231x87.jpg?t=1745368575",
+      "store_url": "https://store.steampowered.com/app/240/",
+      "image_path": "/raptor/shop/catalogue/0ddb9aabdd7cf0b96f62.jpg"
+    },
+    "Craftopia": {
+      "status": "matched",
+      "name": "Craftopia",
+      "steam_app_id": 1307550,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307550/f5c95748641e6ee72d09f7aaca78cbda6bb23b4e/capsule_231x87.jpg?t=1789461983",
+      "store_url": "https://store.steampowered.com/app/1307550/",
+      "image_path": "/raptor/shop/catalogue/8b097552340ee31efcb3.jpg"
+    },
+    "CryoFall": {
+      "status": "matched",
+      "name": "CryoFall",
+      "steam_app_id": 829590,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/829590/capsule_231x87.jpg?t=1793983699",
+      "store_url": "https://store.steampowered.com/app/829590/",
+      "image_path": "/raptor/shop/catalogue/e4ac5260c8e905b81ba5.jpg"
+    },
+    "Cube 2: Sauerbraten": {
+      "status": "no exact artwork match"
+    },
+    "Cubic Odyssey": {
+      "status": "matched",
+      "name": "Cubic Odyssey",
+      "steam_app_id": 3400000,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/2e441797841cc4e696cb8a45f9d390323c59b949/capsule_231x87.jpg?t=1783408157",
+      "store_url": "https://store.steampowered.com/app/3400000/",
+      "image_path": "/raptor/shop/catalogue/bb3c69aa1e12bc7abfe6.jpg"
+    },
+    "Custom HLDS Engine Game": {
+      "status": "no exact artwork match"
+    },
+    "Custom ReHLDS Engine Game": {
+      "status": "no exact artwork match"
+    },
+    "Custom Source Engine Game": {
+      "status": "no exact artwork match"
+    },
+    "DDNet": {
+      "status": "matched",
+      "name": "DDNet",
+      "steam_app_id": 412220,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412220/capsule_231x87.jpg?t=1757418450",
+      "store_url": "https://store.steampowered.com/app/412220/",
+      "image_path": "/raptor/shop/catalogue/f61729b187100d27ba20.jpg"
+    },
+    "DDRaceNetwork": {
+      "status": "no exact artwork match"
+    },
+    "Databases & Storage": {
+      "status": "placeholder"
+    },
+    "DayZ": {
+      "status": "matched",
+      "name": "DayZ",
+      "steam_app_id": 221100,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_231x87.jpg?t=1792059745",
+      "store_url": "https://store.steampowered.com/app/221100/",
+      "image_path": "/raptor/shop/catalogue/685390117862ba039d70.jpg"
+    },
+    "Dead Matter": {
+      "status": "matched",
+      "name": "Dead Matter",
+      "steam_app_id": 2184150,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2184150/capsule_231x87.jpg?t=1695840276",
+      "store_url": "https://store.steampowered.com/app/2184150/",
+      "image_path": "/raptor/shop/catalogue/e23a213b498f79530e6a.jpg"
+    },
+    "Don't Starve Together": {
+      "status": "matched",
+      "name": "Don't Starve Together",
+      "steam_app_id": 322330,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/29836375ea0f65ee0495d97a26c997f8cef7cab7/capsule_231x87.jpg?t=1793044716",
+      "store_url": "https://store.steampowered.com/app/322330/",
+      "image_path": "/raptor/shop/catalogue/0b377252c6feb0c0252b.jpg"
+    },
+    "ET Legacy": {
+      "status": "placeholder"
+    },
+    "Eco": {
+      "status": "matched",
+      "name": "Eco",
+      "steam_app_id": 382310,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/72a2b6a6050d350faa2cb61358d58ac89e444b73/capsule_231x87.jpg?t=1780512554",
+      "store_url": "https://store.steampowered.com/app/382310/",
+      "image_path": "/raptor/shop/catalogue/330a4e5fcb85d85d41ac.jpg"
+    },
+    "Empyrion: Galactic Survival": {
+      "status": "matched",
+      "name": "Empyrion - Galactic Survival",
+      "steam_app_id": 383120,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/capsule_231x87.jpg?t=1777493934",
+      "store_url": "https://store.steampowered.com/app/383120/",
+      "image_path": "/raptor/shop/catalogue/870904d0d3d159eac589.jpg"
+    },
+    "Enshrouded": {
+      "status": "matched",
+      "name": "Enshrouded",
+      "steam_app_id": 1203620,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg?t=1796120795",
+      "store_url": "https://store.steampowered.com/app/1203620/",
+      "image_path": "/raptor/shop/catalogue/520ca13a71c03dbb62ca.jpg"
+    },
+    "Euro Truck Simulator 2": {
+      "status": "matched",
+      "name": "Euro Truck Simulator 2",
+      "steam_app_id": 227300,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/da84d11d3ddd817e0cca299608b469a854d75ba5/capsule_231x87.jpg?t=1796222631",
+      "store_url": "https://store.steampowered.com/app/227300/",
+      "image_path": "/raptor/shop/catalogue/954d15c12aabcf5abe09.jpg"
+    },
+    "Factorio": {
+      "status": "matched",
+      "name": "Factorio",
+      "steam_app_id": 427520,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343",
+      "store_url": "https://store.steampowered.com/app/427520/",
+      "image_path": "/raptor/shop/catalogue/c8de2947505eca0dc89d.jpg"
+    },
+    "Farming Simulator": {
+      "status": "matched",
+      "name": "Farming Simulator 25",
+      "steam_app_id": 2300320,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300320/f56e9279a16ad2f6a0532a7ef72042d7428c00c7/capsule_231x87.jpg?t=1793106374",
+      "store_url": "https://store.steampowered.com/app/2300320/",
+      "image_path": "/raptor/shop/catalogue/d75cfb1320a5ae860dd0.jpg"
+    },
+    "FiveM": {
+      "status": "no exact artwork match"
+    },
+    "Fof": {
+      "status": "matched",
+      "name": "Fistful of Frags",
+      "steam_app_id": 265630,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/265630/capsule_231x87.jpg?t=1796222287",
+      "store_url": "https://store.steampowered.com/app/265630/",
+      "image_path": "/raptor/shop/catalogue/0ffd9e5c434ba6e56956.jpg"
+    },
+    "Fortresscraft Evolved": {
+      "status": "matched",
+      "name": "FortressCraft Evolved!",
+      "steam_app_id": 254200,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254200/afdde99ac1f620194de2dfb310d5e0e7845ab482/capsule_231x87.jpg?t=1730217000",
+      "store_url": "https://store.steampowered.com/app/254200/",
+      "image_path": "/raptor/shop/catalogue/b7271ae9ce152cf5475d.jpg"
+    },
+    "Foundry": {
+      "status": "matched",
+      "name": "FOUNDRY",
+      "steam_app_id": 983870,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/983870/a0c918dc91c6e7574a0c236322886ab76e36eef3/capsule_231x87.jpg?t=1777381483",
+      "store_url": "https://store.steampowered.com/app/983870/",
+      "image_path": "/raptor/shop/catalogue/88bc6ea46083b1ed223f.jpg"
+    },
+    "Frozen Flame": {
+      "status": "matched",
+      "name": "Frozen Flame",
+      "steam_app_id": 715400,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/715400/capsule_231x87.jpg?t=1796309710",
+      "store_url": "https://store.steampowered.com/app/715400/",
+      "image_path": "/raptor/shop/catalogue/520f1180de87ae4ccc96.jpg"
+    },
+    "Garrys Mod": {
+      "status": "matched",
+      "name": "Garry's Mod",
+      "steam_app_id": 4000,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/2e52d9b905feebfdaaf2db6ad7afece10991d504/capsule_231x87.jpg?t=1796336837",
+      "store_url": "https://store.steampowered.com/app/4000/",
+      "image_path": "/raptor/shop/catalogue/02fea7893ed151eb241d.jpg"
+    },
+    "Grand Theft Auto Connected": {
+      "status": "no exact artwork match"
+    },
+    "Ground Branch": {
+      "status": "matched",
+      "name": "GROUND BRANCH",
+      "steam_app_id": 16900,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/16900/0c720dc9a4fdfe67f2a66ecc5de28e0a887e0988/capsule_231x87.jpg?t=1796353858",
+      "store_url": "https://store.steampowered.com/app/16900/",
+      "image_path": "/raptor/shop/catalogue/0713c81e41c1f499be96.jpg"
+    },
+    "Half-Life 2: Deathmatch": {
+      "status": "matched",
+      "name": "Half-Life 2: Deathmatch",
+      "steam_app_id": 320,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320/capsule_231x87.jpg?t=1749481506",
+      "store_url": "https://store.steampowered.com/app/320/",
+      "image_path": "/raptor/shop/catalogue/cacde10032fd57c3324c.jpg"
+    },
+    "Hogwarp": {
+      "status": "no exact artwork match"
+    },
+    "Holdfast NaW": {
+      "status": "matched",
+      "name": "Holdfast: Nations At War",
+      "steam_app_id": 589290,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589290/ab1b7f48a2a5faa2661541ec92d142253e78b09b/capsule_231x87.jpg?t=1789730298",
+      "store_url": "https://store.steampowered.com/app/589290/",
+      "image_path": "/raptor/shop/catalogue/631744a39ab2cc154d0c.jpg"
+    },
+    "HumanitZ": {
+      "status": "matched",
+      "name": "HumanitZ",
+      "steam_app_id": 1766060,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766060/0d5e3fcaf999e6ba77e02b1058b91095e13a23b9/capsule_231x87.jpg?t=1794448485",
+      "store_url": "https://store.steampowered.com/app/1766060/",
+      "image_path": "/raptor/shop/catalogue/869e3b6ec3582b5300a5.jpg"
+    },
+    "Hurtworld": {
+      "status": "matched",
+      "name": "Hurtworld",
+      "steam_app_id": 393420,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393420/capsule_231x87.jpg?t=1597169414",
+      "store_url": "https://store.steampowered.com/app/393420/",
+      "image_path": "/raptor/shop/catalogue/d793ffc4258b1368d27c.jpg"
+    },
+    "Hytale": {
+      "status": "no exact artwork match"
+    },
+    "IW4x": {
+      "status": "no exact artwork match"
+    },
+    "Icarus": {
+      "status": "matched",
+      "name": "ICARUS",
+      "steam_app_id": 1149460,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/capsule_231x87.jpg?t=1794195489",
+      "store_url": "https://store.steampowered.com/app/1149460/",
+      "image_path": "/raptor/shop/catalogue/66d584383aaa9c3215c8.jpg"
+    },
+    "Insurgency": {
+      "status": "matched",
+      "name": "Insurgency",
+      "steam_app_id": 222880,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222880/capsule_231x87.jpg?t=1758742858",
+      "store_url": "https://store.steampowered.com/app/222880/",
+      "image_path": "/raptor/shop/catalogue/0ca02d0d1b171c6a1450.jpg"
+    },
+    "Insurgency: Sandstorm": {
+      "status": "matched",
+      "name": "Insurgency: Sandstorm",
+      "steam_app_id": 581320,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/581320/a528a5c27d1a8eb3068dea3a10397e11b21ccbe6/capsule_231x87.jpg?t=1791994390",
+      "store_url": "https://store.steampowered.com/app/581320/",
+      "image_path": "/raptor/shop/catalogue/902bd7c1f8ae678d89ff.jpg"
+    },
+    "Iosoccer server": {
+      "status": "matched",
+      "name": "IOSoccer",
+      "steam_app_id": 673560,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673560/73e6438a53b1b6124c3247064a24f2f7183dea64/capsule_231x87.jpg?t=1791367605",
+      "store_url": "https://store.steampowered.com/app/673560/",
+      "image_path": "/raptor/shop/catalogue/f0907c81a9ec8746bb7b.jpg"
+    },
+    "Just Cause 3 Multiplayer": {
+      "status": "no exact artwork match"
+    },
+    "Kerbal Space Program": {
+      "status": "matched",
+      "name": "Kerbal Space Program",
+      "steam_app_id": 220200,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/capsule_231x87.jpg?t=1738037585",
+      "store_url": "https://store.steampowered.com/app/220200/",
+      "image_path": "/raptor/shop/catalogue/67547e1d9978344d8999.jpg"
+    },
+    "Killing Floor 2": {
+      "status": "matched",
+      "name": "Killing Floor 2",
+      "steam_app_id": 232090,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/capsule_231x87.jpg?t=1774538987",
+      "store_url": "https://store.steampowered.com/app/232090/",
+      "image_path": "/raptor/shop/catalogue/408f9cba9520ccd75efe.jpg"
+    },
+    "LAC-Online Public Server": {
+      "status": "no exact artwork match"
+    },
+    "LeagueSandbox": {
+      "status": "no exact artwork match"
+    },
+    "Left 4 Dead": {
+      "status": "matched",
+      "name": "Left 4 Dead",
+      "steam_app_id": 500,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/500/capsule_231x87.jpg?t=1745368560",
+      "store_url": "https://store.steampowered.com/app/500/",
+      "image_path": "/raptor/shop/catalogue/08c5115f351acb0f76c0.jpg"
+    },
+    "Left 4 Dead 2": {
+      "status": "matched",
+      "name": "Left 4 Dead 2",
+      "steam_app_id": 550,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/capsule_231x87.jpg?t=1772742214",
+      "store_url": "https://store.steampowered.com/app/550/",
+      "image_path": "/raptor/shop/catalogue/be87404dc3f516fe848c.jpg"
+    },
+    "Longvinter": {
+      "status": "matched",
+      "name": "Longvinter",
+      "steam_app_id": 1635450,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635450/capsule_231x87.jpg?t=1740149927",
+      "store_url": "https://store.steampowered.com/app/1635450/",
+      "image_path": "/raptor/shop/catalogue/e7ccd5daae645c1ada5a.jpg"
+    },
+    "Midnight Ghost Hunt": {
+      "status": "matched",
+      "name": "Midnight Ghost Hunt",
+      "steam_app_id": 915810,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/915810/capsule_231x87.jpg?t=1723598682",
+      "store_url": "https://store.steampowered.com/app/915810/",
+      "image_path": "/raptor/shop/catalogue/d63a59d6032a45731913.jpg"
+    },
+    "Mindustry": {
+      "status": "matched",
+      "name": "Mindustry",
+      "steam_app_id": 1127400,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/capsule_231x87.jpg?t=1784823019",
+      "store_url": "https://store.steampowered.com/app/1127400/",
+      "image_path": "/raptor/shop/catalogue/18a3694749792cc4143c.jpg"
+    },
+    "Minecraft": {
+      "status": "placeholder"
+    },
+    "Minecraft Proxies": {
+      "status": "placeholder"
+    },
+    "Minetest": {
+      "status": "no exact artwork match"
+    },
+    "Modiverse": {
+      "status": "matched",
+      "name": "Modiverse",
+      "steam_app_id": 1281150,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281150/capsule_231x87.jpg?t=1613751296",
+      "store_url": "https://store.steampowered.com/app/1281150/",
+      "image_path": "/raptor/shop/catalogue/ed710ff1fa41d7570929.jpg"
+    },
+    "Mordhau": {
+      "status": "matched",
+      "name": "MORDHAU",
+      "steam_app_id": 629760,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/a3c23c764d4e2184322980bc8e40f69dafb99e2a/capsule_231x87.jpg?t=1777933284",
+      "store_url": "https://store.steampowered.com/app/629760/",
+      "image_path": "/raptor/shop/catalogue/b55cedf10f7fc49898ff.jpg"
+    },
+    "Mount & Blade II: Bannerlord": {
+      "status": "matched",
+      "name": "Mount & Blade II: Bannerlord",
+      "steam_app_id": 261550,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_231x87.jpg?t=1764252300",
+      "store_url": "https://store.steampowered.com/app/261550/",
+      "image_path": "/raptor/shop/catalogue/4946bbe180529229a5d9.jpg"
+    },
+    "Multi Theft Auto": {
+      "status": "no exact artwork match"
+    },
+    "Mumble Server": {
+      "status": "placeholder"
+    },
+    "Myth of Empires": {
+      "status": "matched",
+      "name": "Myth of Empires",
+      "steam_app_id": 1371580,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371580/capsule_231x87.jpg?t=1783469343",
+      "store_url": "https://store.steampowered.com/app/1371580/",
+      "image_path": "/raptor/shop/catalogue/2db0ef74ca6db2e947f3.jpg"
+    },
+    "Nazi Zombies: Portable": {
+      "status": "no exact artwork match"
+    },
+    "Necesse": {
+      "status": "matched",
+      "name": "Necesse",
+      "steam_app_id": 1169040,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/b0ee976720b6f5274a623eae4c2c1f5853267cbc/capsule_231x87_alt_assets_8.jpg?t=1796124375",
+      "store_url": "https://store.steampowered.com/app/1169040/",
+      "image_path": "/raptor/shop/catalogue/8448aff9a076c849988c.jpg"
+    },
+    "NeosVR": {
+      "status": "no exact artwork match"
+    },
+    "Neverwinter Nights: Enhanced Edition": {
+      "status": "matched",
+      "name": "Neverwinter Nights: Enhanced Edition",
+      "steam_app_id": 704450,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704450/capsule_231x87.jpg?t=1793821003",
+      "store_url": "https://store.steampowered.com/app/704450/",
+      "image_path": "/raptor/shop/catalogue/dc8b63aaa6b7d2226095.jpg"
+    },
+    "Night Of The Dead": {
+      "status": "matched",
+      "name": "Night of the Dead",
+      "steam_app_id": 1377380,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377380/53e2b07ef36dc347f27248f44a4fc616746fb971/capsule_231x87.jpg?t=1760364619",
+      "store_url": "https://store.steampowered.com/app/1377380/",
+      "image_path": "/raptor/shop/catalogue/7011d07989d34966988c.jpg"
+    },
+    "Nightingale": {
+      "status": "matched",
+      "name": "Nightingale",
+      "steam_app_id": 1928980,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928980/capsule_231x87.jpg?t=1769102593",
+      "store_url": "https://store.steampowered.com/app/1928980/",
+      "image_path": "/raptor/shop/catalogue/dbcf1a61191cb5625243.jpg"
+    },
+    "No Love Lost": {
+      "status": "matched",
+      "name": "No Love Lost",
+      "steam_app_id": 1873120,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873120/capsule_231x87.jpg?t=1714106618",
+      "store_url": "https://store.steampowered.com/app/1873120/",
+      "image_path": "/raptor/shop/catalogue/4454710ec151d899004c.jpg"
+    },
+    "No One Survived": {
+      "status": "matched",
+      "name": "No One Survived",
+      "steam_app_id": 1963370,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963370/capsule_231x87.jpg?t=1766828123",
+      "store_url": "https://store.steampowered.com/app/1963370/",
+      "image_path": "/raptor/shop/catalogue/6c6fd5af09e9bde2b0de.jpg"
+    },
+    "Nova-Life: Amboise": {
+      "status": "matched",
+      "name": "Nova-Life: Amboise",
+      "steam_app_id": 885570,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/885570/capsule_231x87.jpg?t=1771038065",
+      "store_url": "https://store.steampowered.com/app/885570/",
+      "image_path": "/raptor/shop/catalogue/3502b495727d58412007.jpg"
+    },
+    "Nuclear Option": {
+      "status": "matched",
+      "name": "Nuclear Option",
+      "steam_app_id": 2168680,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168680/712c0765e3f306ffdfb8d96ae3a624e27c4c57fa/capsule_231x87.jpg?t=1793124924",
+      "store_url": "https://store.steampowered.com/app/2168680/",
+      "image_path": "/raptor/shop/catalogue/5422d7fc87c33e3938cb.jpg"
+    },
+    "Onset": {
+      "status": "matched",
+      "name": "Onset",
+      "steam_app_id": 1105810,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105810/capsule_231x87.jpg?t=1693334544",
+      "store_url": "https://store.steampowered.com/app/1105810/",
+      "image_path": "/raptor/shop/catalogue/5dfe314666d504631165.jpg"
+    },
+    "Open Fortress": {
+      "status": "matched",
+      "name": "Open Fortress",
+      "steam_app_id": 3561320,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561320/e1f46048ea26f51cfe5eba1af2d6e503d95e3d7a/capsule_231x87.jpg?t=1766685844",
+      "store_url": "https://store.steampowered.com/app/3561320/",
+      "image_path": "/raptor/shop/catalogue/ec616af24963d81a8d3c.jpg"
+    },
+    "OpenArena": {
+      "status": "no exact artwork match"
+    },
+    "OpenMP": {
+      "status": "no exact artwork match"
+    },
+    "OpenRA": {
+      "status": "no exact artwork match"
+    },
+    "OpenRCT2": {
+      "status": "no exact artwork match"
+    },
+    "OpenTTD Server": {
+      "status": "matched",
+      "name": "OpenTTD",
+      "steam_app_id": 1536610,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/capsule_231x87.jpg?t=1773680448",
+      "store_url": "https://store.steampowered.com/app/1536610/",
+      "image_path": "/raptor/shop/catalogue/38ed63e04dc559427468.jpg"
+    },
+    "Operation Harsh Doorstop": {
+      "status": "matched",
+      "name": "Operation: Harsh Doorstop",
+      "steam_app_id": 736590,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736590/18dfd0df2846b9d7e15a8ee779335de5dfd1b94c/capsule_231x87.jpg?t=1779659854",
+      "store_url": "https://store.steampowered.com/app/736590/",
+      "image_path": "/raptor/shop/catalogue/3dc5ab4f3c56b5c70762.jpg"
+    },
+    "Palworld": {
+      "status": "matched",
+      "name": "Palworld",
+      "steam_app_id": 1623730,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg?t=1796374668",
+      "store_url": "https://store.steampowered.com/app/1623730/",
+      "image_path": "/raptor/shop/catalogue/dff60a166277634a75c0.jpg"
+    },
+    "Path Of Titans": {
+      "status": "no exact artwork match"
+    },
+    "Pavlov VR": {
+      "status": "no exact artwork match"
+    },
+    "PixARK": {
+      "status": "matched",
+      "name": "PixARK",
+      "steam_app_id": 593600,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/593600/capsule_231x87.jpg?t=1787790345",
+      "store_url": "https://store.steampowered.com/app/593600/",
+      "image_path": "/raptor/shop/catalogue/e41cc46156f43269879a.jpg"
+    },
+    "Plains of Pain": {
+      "status": "matched",
+      "name": "Plains of Pain",
+      "steam_app_id": 2218970,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218970/7f2d6f4bbd9914907c8f8eaff01b3c1f824cb9b7/capsule_231x87.jpg?t=1791887399",
+      "store_url": "https://store.steampowered.com/app/2218970/",
+      "image_path": "/raptor/shop/catalogue/826038fc28b5088477ad.jpg"
+    },
+    "Portal Knights": {
+      "status": "matched",
+      "name": "Portal Knights",
+      "steam_app_id": 374040,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374040/capsule_231x87.jpg?t=1793371507",
+      "store_url": "https://store.steampowered.com/app/374040/",
+      "image_path": "/raptor/shop/catalogue/216a5f8631e72aa053c2.jpg"
+    },
+    "Post Scriptum": {
+      "status": "no exact artwork match"
+    },
+    "Project Zomboid": {
+      "status": "matched",
+      "name": "Project Zomboid",
+      "steam_app_id": 108600,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_231x87.jpg?t=1794338497",
+      "store_url": "https://store.steampowered.com/app/108600/",
+      "image_path": "/raptor/shop/catalogue/a628c4688890a5a8da86.jpg"
+    },
+    "Puck": {
+      "status": "matched",
+      "name": "Puck",
+      "steam_app_id": 2994020,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994020/1adfa70f9a4a0c2948660b9fa0e0125af770d398/capsule_231x87.jpg?t=1779700778",
+      "store_url": "https://store.steampowered.com/app/2994020/",
+      "image_path": "/raptor/shop/catalogue/911b658b1ba12273b568.jpg"
+    },
+    "Quake Live": {
+      "status": "matched",
+      "name": "Quake Live",
+      "steam_app_id": 282440,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282440/capsule_231x87.jpg?t=1742481724",
+      "store_url": "https://store.steampowered.com/app/282440/",
+      "image_path": "/raptor/shop/catalogue/c65deb085c209eaa664d.jpg"
+    },
+    "R5Reloaded": {
+      "status": "no exact artwork match"
+    },
+    "Rage.MP": {
+      "status": "no exact artwork match"
+    },
+    "RageCOOP": {
+      "status": "no exact artwork match"
+    },
+    "RedM": {
+      "status": "no exact artwork match"
+    },
+    "Renown": {
+      "status": "matched",
+      "name": "Renown",
+      "steam_app_id": 1488310,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488310/05f1d803aaea6a90b54dc41b11eeae80fd5aab0d/capsule_231x87.jpg?t=1776841175",
+      "store_url": "https://store.steampowered.com/app/1488310/",
+      "image_path": "/raptor/shop/catalogue/538ff6fdc1e22e122899.jpg"
+    },
+    "Resonite": {
+      "status": "matched",
+      "name": "Resonite",
+      "steam_app_id": 2519830,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519830/capsule_231x87.jpg?t=1789588505",
+      "store_url": "https://store.steampowered.com/app/2519830/",
+      "image_path": "/raptor/shop/catalogue/cdee4a59ab4d59507aba.jpg"
+    },
+    "RimWorld": {
+      "status": "matched",
+      "name": "RimWorld",
+      "steam_app_id": 294100,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/a805ac5e3ceb54a2d7d3e1c1049907f1ef8bbb89/capsule_231x87.jpg?t=1782756789",
+      "store_url": "https://store.steampowered.com/app/294100/",
+      "image_path": "/raptor/shop/catalogue/0e73122a7c3b134720a2.jpg"
+    },
+    "Rising World": {
+      "status": "matched",
+      "name": "Rising World",
+      "steam_app_id": 324080,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/324080/6fe41733db3f7d660881029c648fd72f0ee4efe9/capsule_231x87.jpg?t=1796293521",
+      "store_url": "https://store.steampowered.com/app/324080/",
+      "image_path": "/raptor/shop/catalogue/4ea5b114d4ab166b3489.jpg"
+    },
+    "Risk of Rain 2": {
+      "status": "matched",
+      "name": "Risk of Rain 2",
+      "steam_app_id": 632360,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_231x87.jpg?t=1791475448",
+      "store_url": "https://store.steampowered.com/app/632360/",
+      "image_path": "/raptor/shop/catalogue/974894618acf44ea906a.jpg"
+    },
+    "Romestead": {
+      "status": "matched",
+      "name": "Romestead",
+      "steam_app_id": 1805320,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805320/33759952b7faa7b9fe2707104f7fe14660854db9/capsule_231x87.jpg?t=1790242632",
+      "store_url": "https://store.steampowered.com/app/1805320/",
+      "image_path": "/raptor/shop/catalogue/7341a7b0dab642028335.jpg"
+    },
+    "Rust": {
+      "status": "matched",
+      "name": "Rust",
+      "steam_app_id": 252490,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/21aac0b6e20e1ba12f635e7deb730e32a51afbd5/capsule_231x87.jpg?t=1781536981",
+      "store_url": "https://store.steampowered.com/app/252490/",
+      "image_path": "/raptor/shop/catalogue/d9aa89fdd15ad5c41d9c.jpg"
+    },
+    "SA-MP": {
+      "status": "no exact artwork match"
+    },
+    "SCP: Secret Laboratory": {
+      "status": "matched",
+      "name": "SCP: Secret Laboratory",
+      "steam_app_id": 700330,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/700330/0a0e49bfcd537f115f609fb8041a74e77d4c0c56/capsule_231x87.jpg?t=1794595733",
+      "store_url": "https://store.steampowered.com/app/700330/",
+      "image_path": "/raptor/shop/catalogue/3d2e4f4d9aa11317f724.jpg"
+    },
+    "SCUM": {
+      "status": "matched",
+      "name": "SCUM",
+      "steam_app_id": 513710,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/93c390ab3669680cc6068d900d9ec61a0a913391/capsule_231x87.jpg?t=1794834746",
+      "store_url": "https://store.steampowered.com/app/513710/",
+      "image_path": "/raptor/shop/catalogue/0a872f3bd9ab18d5b429.jpg"
+    },
+    "Satisfactory": {
+      "status": "matched",
+      "name": "Satisfactory",
+      "steam_app_id": 526870,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/fe7cbb345c177f83f829a61f0e0ab951b42c7ab1/capsule_231x87.jpg?t=1791192059",
+      "store_url": "https://store.steampowered.com/app/526870/",
+      "image_path": "/raptor/shop/catalogue/6f12a6a702ce0cc286e0.jpg"
+    },
+    "Smalland: Survive the Wilds": {
+      "status": "matched",
+      "name": "Smalland: Survive the Wilds",
+      "steam_app_id": 768200,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/capsule_231x87.jpg?t=1787165670",
+      "store_url": "https://store.steampowered.com/app/768200/",
+      "image_path": "/raptor/shop/catalogue/73078bdf11ec6398a306.jpg"
+    },
+    "Solace Crafting": {
+      "status": "matched",
+      "name": "Solace Crafting",
+      "steam_app_id": 670260,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/670260/9b150feabb8e73d6b2551aa1a18a537037cdfd8f/capsule_231x87.jpg?t=1782530557",
+      "store_url": "https://store.steampowered.com/app/670260/",
+      "image_path": "/raptor/shop/catalogue/8a97b7b22afd5075e569.jpg"
+    },
+    "Soldat": {
+      "status": "matched",
+      "name": "Soldat",
+      "steam_app_id": 638490,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638490/capsule_231x87.jpg?t=1756567404",
+      "store_url": "https://store.steampowered.com/app/638490/",
+      "image_path": "/raptor/shop/catalogue/b5770303dd17a19ceacc.jpg"
+    },
+    "Soldat 2": {
+      "status": "matched",
+      "name": "Soldat 2",
+      "steam_app_id": 474220,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474220/capsule_231x87.jpg?t=1756567401",
+      "store_url": "https://store.steampowered.com/app/474220/",
+      "image_path": "/raptor/shop/catalogue/2f52f6e0e4da7969a7d2.jpg"
+    },
+    "Sonic Robo Blast 2": {
+      "status": "no exact artwork match"
+    },
+    "Sons Of The Forest": {
+      "status": "matched",
+      "name": "Sons Of The Forest",
+      "steam_app_id": 1326470,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_231x87.jpg?t=1708624856",
+      "store_url": "https://store.steampowered.com/app/1326470/",
+      "image_path": "/raptor/shop/catalogue/7d418a4eb16f2318f5ce.jpg"
+    },
+    "Soulmask": {
+      "status": "matched",
+      "name": "Soulmask",
+      "steam_app_id": 2646460,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/d3fb1970e1ba3a14625220b18649177fdeb92c66/capsule_231x87.jpg?t=1794366233",
+      "store_url": "https://store.steampowered.com/app/2646460/",
+      "image_path": "/raptor/shop/catalogue/b77d4fff2916bcfc1fd0.jpg"
+    },
+    "SourceCoop": {
+      "status": "no exact artwork match"
+    },
+    "Space Engineers": {
+      "status": "matched",
+      "name": "Space Engineers",
+      "steam_app_id": 244850,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/63201128a69ccc6dd45e0e7ae4010abd79e947ae/capsule_231x87.jpg?t=1794852618",
+      "store_url": "https://store.steampowered.com/app/244850/",
+      "image_path": "/raptor/shop/catalogue/ad67ca542173349bd146.jpg"
+    },
+    "Spacestation 14": {
+      "status": "matched",
+      "name": "Space Station 14",
+      "steam_app_id": 1255460,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1255460/d9da386e8aa2129650c531be3f2f76e20e2c6e5c/capsule_231x87.jpg?t=1794915506",
+      "store_url": "https://store.steampowered.com/app/1255460/",
+      "image_path": "/raptor/shop/catalogue/40a78f06d96172b781a3.jpg"
+    },
+    "Squad": {
+      "status": "matched",
+      "name": "Squad",
+      "steam_app_id": 393380,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/e069cbeca98b633002e2d2202b4cc4ae58138549/capsule_231x87.jpg?t=1792423549",
+      "store_url": "https://store.steampowered.com/app/393380/",
+      "image_path": "/raptor/shop/catalogue/df6163f4a4103bd6eb3c.jpg"
+    },
+    "StarRupture Wine": {
+      "status": "matched",
+      "name": "StarRupture",
+      "steam_app_id": 1631270,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/e0ca331b1b634c9cb82adbd2dca2ecbb74ee5241/capsule_231x87.jpg?t=1795184368",
+      "store_url": "https://store.steampowered.com/app/1631270/",
+      "image_path": "/raptor/shop/catalogue/5e01f5dae3cb50e29d6d.jpg"
+    },
+    "Starbound": {
+      "status": "matched",
+      "name": "Starbound",
+      "steam_app_id": 211820,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/211820/capsule_231x87.jpg?t=1782391980",
+      "store_url": "https://store.steampowered.com/app/211820/",
+      "image_path": "/raptor/shop/catalogue/c2e8de104a24c526f906.jpg"
+    },
+    "Stationeers": {
+      "status": "matched",
+      "name": "Stationeers",
+      "steam_app_id": 544550,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/capsule_231x87.jpg?t=1787270003",
+      "store_url": "https://store.steampowered.com/app/544550/",
+      "image_path": "/raptor/shop/catalogue/16213797a6e35e50200e.jpg"
+    },
+    "Stay In Tarkov": {
+      "status": "no exact artwork match"
+    },
+    "Stormworks: Build and Rescue": {
+      "status": "matched",
+      "name": "Stormworks: Build and Rescue",
+      "steam_app_id": 573090,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/573090/capsule_231x87.jpg?t=1772367420",
+      "store_url": "https://store.steampowered.com/app/573090/",
+      "image_path": "/raptor/shop/catalogue/2d59349e2b1c8576e8c9.jpg"
+    },
+    "Subnautica": {
+      "status": "matched",
+      "name": "Subnautica",
+      "steam_app_id": 264710,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/capsule_231x87.jpg?t=1777456112",
+      "store_url": "https://store.steampowered.com/app/264710/",
+      "image_path": "/raptor/shop/catalogue/729fcf941e3d5a7e6e39.jpg"
+    },
+    "Sunkenland": {
+      "status": "matched",
+      "name": "Sunkenland",
+      "steam_app_id": 2080690,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080690/capsule_231x87.jpg?t=1748457033",
+      "store_url": "https://store.steampowered.com/app/2080690/",
+      "image_path": "/raptor/shop/catalogue/74b8f924f647dc0f3c86.jpg"
+    },
+    "SuperTuxKart": {
+      "status": "no exact artwork match"
+    },
+    "Sven Co-op": {
+      "status": "matched",
+      "name": "Sven Co-op",
+      "steam_app_id": 225840,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225840/capsule_231x87.jpg?t=1794376667",
+      "store_url": "https://store.steampowered.com/app/225840/",
+      "image_path": "/raptor/shop/catalogue/db5cbf97467a4db0252b.jpg"
+    },
+    "Swords 'n Magic and Stuff": {
+      "status": "matched",
+      "name": "Swords 'n Magic and Stuff",
+      "steam_app_id": 810040,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/810040/capsule_231x87.jpg?t=1773190593",
+      "store_url": "https://store.steampowered.com/app/810040/",
+      "image_path": "/raptor/shop/catalogue/e7617aa98083eab0497d.jpg"
+    },
+    "Tachyon": {
+      "status": "no exact artwork match"
+    },
+    "Team Fortress 2": {
+      "status": "matched",
+      "name": "Team Fortress 2",
+      "steam_app_id": 440,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/capsule_231x87.jpg?t=1757348372",
+      "store_url": "https://store.steampowered.com/app/440/",
+      "image_path": "/raptor/shop/catalogue/5c66c2daf547126fa411.jpg"
+    },
+    "Team Fortress 2 Classic": {
+      "status": "no exact artwork match"
+    },
+    "TeamSpeak": {
+      "status": "placeholder"
+    },
+    "Teeworlds": {
+      "status": "matched",
+      "name": "Teeworlds",
+      "steam_app_id": 380840,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380840/capsule_231x87.jpg?t=1578354106",
+      "store_url": "https://store.steampowered.com/app/380840/",
+      "image_path": "/raptor/shop/catalogue/be66847f835b12cc9dc9.jpg"
+    },
+    "TerraTech Worlds": {
+      "status": "matched",
+      "name": "TerraTech Worlds",
+      "steam_app_id": 2313330,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2313330/dadebaaa641ab461ae065770d3da7b1dc37cf187/capsule_231x87.jpg?t=1777900200",
+      "store_url": "https://store.steampowered.com/app/2313330/",
+      "image_path": "/raptor/shop/catalogue/ef75e6809158b4055644.jpg"
+    },
+    "Terraria": {
+      "status": "matched",
+      "name": "Terraria",
+      "steam_app_id": 105600,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/capsule_231x87.jpg?t=1792530636",
+      "store_url": "https://store.steampowered.com/app/105600/",
+      "image_path": "/raptor/shop/catalogue/5b77f1f6eacfb564908e.jpg"
+    },
+    "The Forest": {
+      "status": "matched",
+      "name": "The Forest",
+      "steam_app_id": 242760,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/capsule_231x87.jpg?t=1699381053",
+      "store_url": "https://store.steampowered.com/app/242760/",
+      "image_path": "/raptor/shop/catalogue/fabcfe46bf1b25e8a569.jpg"
+    },
+    "The Front": {
+      "status": "matched",
+      "name": "The Front",
+      "steam_app_id": 2285150,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285150/047ff1dee5bc092d57eb335612cf267585c45379/capsule_231x87.jpg?t=1779699935",
+      "store_url": "https://store.steampowered.com/app/2285150/",
+      "image_path": "/raptor/shop/catalogue/21b9d0913a2dbb40e710.jpg"
+    },
+    "The Isle": {
+      "status": "matched",
+      "name": "The Isle",
+      "steam_app_id": 376210,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376210/capsule_231x87.jpg?t=1653237914",
+      "store_url": "https://store.steampowered.com/app/376210/",
+      "image_path": "/raptor/shop/catalogue/ecfcd679ec44f2c4ee39.jpg"
+    },
+    "The Lord of the Rings: Return to Moria": {
+      "status": "matched",
+      "name": "The Lord of the Rings: Return to Moria\u2122",
+      "steam_app_id": 2933130,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/93b8cebe7e5a647354333a3725358c92b1678d41/capsule_231x87.jpg?t=1790022388",
+      "store_url": "https://store.steampowered.com/app/2933130/",
+      "image_path": "/raptor/shop/catalogue/a498feea7dfd223c545e.jpg"
+    },
+    "Tower Unite": {
+      "status": "matched",
+      "name": "Tower Unite",
+      "steam_app_id": 394690,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394690/capsule_231x87.jpg?t=1777941455",
+      "store_url": "https://store.steampowered.com/app/394690/",
+      "image_path": "/raptor/shop/catalogue/ab2e5e99358b54d9e075.jpg"
+    },
+    "Trackmania": {
+      "status": "matched",
+      "name": "Trackmania",
+      "steam_app_id": 2225070,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225070/d879bc5d348ad9a05c24b87dcd9d63d0c5cc6a0d/capsule_231x87.jpg?t=1790944433",
+      "store_url": "https://store.steampowered.com/app/2225070/",
+      "image_path": "/raptor/shop/catalogue/480393a83fa7a355a053.jpg"
+    },
+    "Unturned": {
+      "status": "matched",
+      "name": "Unturned",
+      "steam_app_id": 304930,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304930/e0b5f0f12917ea6d64cb2ee82721380d1e4aa016/capsule_231x87.jpg?t=1783436894",
+      "store_url": "https://store.steampowered.com/app/304930/",
+      "image_path": "/raptor/shop/catalogue/4873c301b7468a64d915.jpg"
+    },
+    "Urban Terror": {
+      "status": "no exact artwork match"
+    },
+    "V Rising": {
+      "status": "matched",
+      "name": "V Rising",
+      "steam_app_id": 1604030,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/9b1b1d0c19ed80e9446c6a3ce37e9fdacf7f14c1/capsule_231x87.jpg?t=1793181016",
+      "store_url": "https://store.steampowered.com/app/1604030/",
+      "image_path": "/raptor/shop/catalogue/e9332f722f4028bcd569.jpg"
+    },
+    "VEIN": {
+      "status": "matched",
+      "name": "VEIN",
+      "steam_app_id": 1857950,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857950/a91648a3cbcf3cf55837439c42feb2879449eab0/capsule_231x87.jpg?t=1790673186",
+      "store_url": "https://store.steampowered.com/app/1857950/",
+      "image_path": "/raptor/shop/catalogue/72a510cd94f32db221dd.jpg"
+    },
+    "Valheim": {
+      "status": "matched",
+      "name": "Valheim",
+      "steam_app_id": 892970,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/cc4520a33c5a7c4d9d8df5f48598c0817d781514/capsule_231x87.jpg?t=1791544831",
+      "store_url": "https://store.steampowered.com/app/892970/",
+      "image_path": "/raptor/shop/catalogue/6dafe0a8c4dcea659ebe.jpg"
+    },
+    "Veloren": {
+      "status": "no exact artwork match"
+    },
+    "Vintage Story": {
+      "status": "no exact artwork match"
+    },
+    "Voyagers of Nera": {
+      "status": "matched",
+      "name": "Voyagers of Nera",
+      "steam_app_id": 2686630,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686630/e78100c895d1a1f9a3838cad9eccecb92094fd4b/capsule_231x87_alt_assets_7.jpg?t=1796361270",
+      "store_url": "https://store.steampowered.com/app/2686630/",
+      "image_path": "/raptor/shop/catalogue/08eb4297528904aada90.jpg"
+    },
+    "Windrose": {
+      "status": "matched",
+      "name": "Windrose",
+      "steam_app_id": 3041230,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041230/6e112d27d66e13071f329e5ff68758dc18bd9a84/capsule_231x87.jpg?t=1795090268",
+      "store_url": "https://store.steampowered.com/app/3041230/",
+      "image_path": "/raptor/shop/catalogue/a8d182aae18154f2b50d.jpg"
+    },
+    "Wurm Unlimited": {
+      "status": "matched",
+      "name": "Wurm Unlimited",
+      "steam_app_id": 366220,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/366220/capsule_231x87.jpg?t=1781884639",
+      "store_url": "https://store.steampowered.com/app/366220/",
+      "image_path": "/raptor/shop/catalogue/78afb4d9e49eee430ea4.jpg"
+    },
+    "Xonotic": {
+      "status": "no exact artwork match"
+    },
+    "Zandronum": {
+      "status": "no exact artwork match"
+    },
+    "alt:V": {
+      "status": "no exact artwork match"
+    },
+    "mohaa": {
+      "status": "placeholder"
+    },
+    "nmrih": {
+      "status": "matched",
+      "name": "No More Room in Hell",
+      "steam_app_id": 224260,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224260/capsule_231x87.jpg?t=1696263772",
+      "store_url": "https://store.steampowered.com/app/224260/",
+      "image_path": "/raptor/shop/catalogue/7f8ad6e2faeb90d8ccf7.jpg"
+    },
+    "starmade": {
+      "status": "matched",
+      "name": "StarMade",
+      "steam_app_id": 244770,
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244770/capsule_231x87.jpg?t=1779717855",
+      "store_url": "https://store.steampowered.com/app/244770/",
+      "image_path": "/raptor/shop/catalogue/c37eb218a2cfe2129be0.jpg"
+    }
+  }
+}

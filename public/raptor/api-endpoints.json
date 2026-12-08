@@ -1,0 +1,216 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/client",
+    "summary": "List accessible servers",
+    "keyType": "Client",
+    "parameters": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/client/account",
+    "summary": "Read account details",
+    "keyType": "Client",
+    "parameters": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/client/servers/{server}",
+    "summary": "Server details",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/client/servers/{server}/resources",
+    "summary": "Live resource usage",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {}
+  },
+  {
+    "method": "POST",
+    "path": "/api/client/servers/{server}/power",
+    "summary": "Send a power signal",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {
+      "signal": "start"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/client/servers/{server}/command",
+    "summary": "Send a console command",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {
+      "command": "say Hello"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/client/servers/{server}/files/list",
+    "summary": "List files",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/client/servers/{server}/backups",
+    "summary": "List backups",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {}
+  },
+  {
+    "method": "POST",
+    "path": "/api/client/servers/{server}/backups",
+    "summary": "Create a backup",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {
+      "name": "API backup",
+      "ignored": "",
+      "is_locked": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/client/servers/{server}/schedules",
+    "summary": "List schedules",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/client/servers/{server}/network/allocations",
+    "summary": "List allocations",
+    "keyType": "Client",
+    "parameters": "server identifier",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/users",
+    "summary": "List users",
+    "keyType": "Application",
+    "parameters": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/users/{user}",
+    "summary": "Read user",
+    "keyType": "Application",
+    "parameters": "numeric user ID",
+    "example": {}
+  },
+  {
+    "method": "POST",
+    "path": "/api/application/users",
+    "summary": "Create user",
+    "keyType": "Application",
+    "parameters": "",
+    "example": {
+      "email": "user@example.com",
+      "username": "newuser",
+      "first_name": "New",
+      "last_name": "User",
+      "password": "REPLACE_WITH_A_STRONG_PASSWORD"
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/application/users/{user}",
+    "summary": "Delete user",
+    "keyType": "Application",
+    "parameters": "numeric user ID",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/servers",
+    "summary": "List servers",
+    "keyType": "Application",
+    "parameters": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/servers/{server}",
+    "summary": "Read server",
+    "keyType": "Application",
+    "parameters": "numeric server ID",
+    "example": {}
+  },
+  {
+    "method": "POST",
+    "path": "/api/application/servers/{server}/suspend",
+    "summary": "Suspend server",
+    "keyType": "Application",
+    "parameters": "numeric server ID",
+    "example": {}
+  },
+  {
+    "method": "POST",
+    "path": "/api/application/servers/{server}/unsuspend",
+    "summary": "Unsuspend server",
+    "keyType": "Application",
+    "parameters": "numeric server ID",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/nodes",
+    "summary": "List nodes",
+    "keyType": "Application",
+    "parameters": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/nodes/{node}",
+    "summary": "Read node",
+    "keyType": "Application",
+    "parameters": "numeric node ID",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/nodes/{node}/allocations",
+    "summary": "List node allocations",
+    "keyType": "Application",
+    "parameters": "numeric node ID",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/locations",
+    "summary": "List locations",
+    "keyType": "Application",
+    "parameters": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/nests",
+    "summary": "List Habitats (API name: nests)",
+    "keyType": "Application",
+    "parameters": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/api/application/nests/{nest}/eggs",
+    "summary": "List Habitat eggs",
+    "keyType": "Application",
+    "parameters": "numeric nest ID",
+    "example": {}
+  }
+]
