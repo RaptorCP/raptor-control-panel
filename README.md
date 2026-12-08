@@ -2,24 +2,34 @@
 
 Power. Performance. Control.
 
-## Latest prepared build: Raptor 1.5 RC1 — Revision 2
+## Latest release: Raptor 1.5 RC1 — Revision 2
 
-8 December 2026 · Release candidate
+**8 December 2026 · Pre-release**
 
-[Official website and downloads](https://www.raptorcp.dev/downloads) · [GitHub releases](https://github.com/RaptorCP/raptor-control-panel/releases)
+[Release page](https://github.com/RaptorCP/raptor-control-panel/releases/tag/v1.5-rc1-r2) · [Official website](https://www.raptorcp.dev/downloads)
 
-Revision 2 includes four live Overview cards with 60-second refresh, read-only dashboard access for Overview-authorised staff, same-origin feed requests, coloured sidebar icons, grouped navigation, Designer branding fallbacks, orange footer text and icons, and corrected website demo navigation. Activity IP suppression covers the main field and recognised top-level metadata.
+| Package | Download |
+| --- | --- |
+| Complete public release bundle | [Raptor_1.5_RC1_Complete_Public_With_Update_Guide.zip](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/Raptor_1.5_RC1_Complete_Public_With_Update_Guide.zip) |
+| Full installation (fresh installations only) | [Raptor_1.5_RC1_Full_Installation.zip](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/Raptor_1.5_RC1_Full_Installation.zip) |
+| Guarded updater (supported existing Raptor installations) | [Raptor_1.5_RC1_Update.zip](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/Raptor_1.5_RC1_Update.zip) |
+| Blueprint compatibility package | [Raptor_1.5_RC1_Blueprint_Compatibility.zip](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/Raptor_1.5_RC1_Blueprint_Compatibility.zip) |
+| Complete source snapshot | [Raptor_1.5_RC1_Source.tar.gz](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/Raptor_1.5_RC1_Source.tar.gz) |
+| Website package | [Raptor_Website_1.5_RC1.zip](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/Raptor_Website_1.5_RC1.zip) |
+| Full package and bundle checksums | [SHA256SUMS-ALL.txt](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/SHA256SUMS-ALL.txt) |
+| Supplied component checksums | [PACKAGE-SHA256SUMS.txt](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/PACKAGE-SHA256SUMS.txt) |
+| Release notes | [RELEASE-NOTES.md](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/RELEASE-NOTES.md) |
+| Customer update instructions | [UPDATE-GUIDE.md](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/UPDATE-GUIDE.md) |
+| License | [LICENSE.md](https://github.com/RaptorCP/raptor-control-panel/releases/download/v1.5-rc1-r2/LICENSE.md) |
 
-The prepared public bundle includes the fresh installer, guarded updater, Blueprint compatibility package, source, website, checksums and expanded update instructions. The GitHub release assets and source tree have not yet been synchronised to this build.
+The updater ZIP contains `START-HERE.txt` and `UPDATE-GUIDE.md`. Read them before running an update. Test on an isolated clone, verify the published SHA-256 checksums, and stop if updater preflight reports local conflicts. Do not bypass conflict protection.
 
-## Updating an existing panel
-
-Read `START-HERE.txt` and `UPDATE-GUIDE.md` inside the RC1 updater. Test on an isolated clone first. Verify the published SHA-256, extract the update ZIP, and run `bash install.sh` from its extracted directory for preflight. Stop if local conflicts are reported. Make verified backups and drain all relevant queues before applying with `RC1_QUEUES_DRAINED=yes bash install.sh --apply`. Never bypass conflict protection. Follow the included guide for scheduler handling, verification and recovery.
+Revision 2 includes the demo-confirmed Overview dashboard permission mapping and guard, same-origin feed requests, orange footer, corrected website demo link, Raptor branding defaults, grouped staff navigation and activity privacy adjustments. Blueprint attribution and upstream licensing notices are retained.
 
 ## Validation status
 
-The dashboard and footer fixes were confirmed on the demo. Fresh installation, frontend compilation and complete guarded upgrade/rollback validation remain outstanding. This is not a production-ready certification.
+This is a release candidate, not a production-ready certification. The dashboard and footer changes were confirmed on the demo. Fresh installation, frontend compilation, authenticated browser rendering, staff permission checks, full upgrade and rollback remain pending.
 
 ## Historical releases
 
-Previous packages remain available in [GitHub releases](https://github.com/RaptorCP/raptor-control-panel/releases). Existing upstream licensing and attribution notices are retained in the source packages.
+Previous packages remain available in [GitHub releases](https://github.com/RaptorCP/raptor-control-panel/releases).
