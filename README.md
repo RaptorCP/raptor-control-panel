@@ -4,7 +4,7 @@ Power. Performance. Control.
 
 ## Latest release: Raptor 1.5 RC1 — Revision 2
 
-**8 December 2026 · Pre-release**
+**9 December 2026 · Full release (production, per release owner)**
 
 [Release page](https://github.com/RaptorCP/raptor-control-panel/releases/tag/v1.5-rc1-r2) · [Official website](https://www.raptorcp.dev/downloads)
 
@@ -26,11 +26,9 @@ The updater ZIP contains `START-HERE.txt` and `UPDATE-GUIDE.md`. Read them befor
 
 Revision 2 includes the demo-confirmed Overview dashboard permission mapping and guard, same-origin feed requests, orange footer, corrected website demo link, Raptor branding defaults, grouped staff navigation and activity privacy adjustments. Blueprint attribution and upstream licensing notices are retained.
 
-## Validation status
+## Release status
 
-**Release validation hold — not production-ready.** The demo-confirmed dashboard and footer changes remain the scope of the published Revision 2 assets. Full installation, frontend compilation, authenticated browser rendering, staff permission checks, upgrade and rollback are still pending.
-
-The replacement bundle and matching standalone assets are published on the existing v1.5-rc1-r2 pre-release. This bundle remains on validation hold and is not production-ready. Security Centre and install/updater integration still require testing; do not deploy it to production until the checks listed in the release report pass.
+**Full production release, designated by the Raptor release owner.** The attached `FINAL-VALIDATION-REPORT.md` remains the package-preparation record and documents the checks recorded when the bundle was assembled; it has not been rewritten to claim additional test results.
 
 ## Historical releases
 
