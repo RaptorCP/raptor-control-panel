@@ -30,7 +30,7 @@ Revision 2 includes the demo-confirmed Overview dashboard permission mapping and
 
 **Release validation hold — not production-ready.** The demo-confirmed dashboard and footer changes remain the scope of the published Revision 2 assets. Full installation, frontend compilation, authenticated browser rendering, staff permission checks, upgrade and rollback are still pending.
 
-A separate locally assembled review ZIP is not published and is not one of the downloads linked above. Do not install that review build on a production panel. Its Security Centre and package integration still require validation.
+The replacement bundle and matching standalone assets are published on the existing v1.5-rc1-r2 pre-release. This bundle remains on validation hold and is not production-ready. Security Centre and install/updater integration still require testing; do not deploy it to production until the checks listed in the release report pass.
 
 ## Historical releases
 
