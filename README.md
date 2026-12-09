@@ -28,7 +28,9 @@ Revision 2 includes the demo-confirmed Overview dashboard permission mapping and
 
 ## Validation status
 
-This is a release candidate, not a production-ready certification. The dashboard and footer changes were confirmed on the demo. Fresh installation, frontend compilation, authenticated browser rendering, staff permission checks, full upgrade and rollback remain pending.
+**Release validation hold — not production-ready.** The demo-confirmed dashboard and footer changes remain the scope of the published Revision 2 assets. Full installation, frontend compilation, authenticated browser rendering, staff permission checks, upgrade and rollback are still pending.
+
+A separate locally assembled review ZIP is not published and is not one of the downloads linked above. Do not install that review build on a production panel. Its Security Centre and package integration still require validation.
 
 ## Historical releases
 
