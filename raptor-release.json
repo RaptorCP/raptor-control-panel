@@ -1,8 +1,8 @@
 {
   "name": "Raptor 1.5 RC1",
   "version": "1.5-rc.1",
-  "date": "2026-12-08",
-  "status": "Release candidate — validation hold (not production-ready)",
-  "type": "Release Candidate",
+  "date": "2026-12-09",
+  "status": "Full production release — designated by the Raptor release owner",
+  "type": "Production Release",
   "build": "20261208-1.5-rc1-r2"
 }
